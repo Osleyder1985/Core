@@ -30,3 +30,16 @@ El primer expediente incorporado se centra en las Mipymes privadas en Cuba:
 
 - [Cierre del corpus jurídico piloto v1 — selección y estado de verificación](docs/planificacion/cierre-corpus-piloto-v1.md)
 - [Matriz de concordancias del Decreto-Ley 88/2024 v1](docs/arquitectura/matriz-concordancias-dl-88-2024-v1.md)
+
+
+## Expediente documental para la creación de una Mipyme privada
+
+Paquete de plantillas de trabajo para que el Asesor Jurídico prepare y controle los documentos del proceso de creación, siempre vinculados a la norma vigente y distinguiendo requisitos legales de documentos auxiliares.
+
+- [Guía del expediente documental](docs/plantillas/expediente-creacion-mipyme-privada/README.md)
+- [Ficha de proyecto empresarial](docs/plantillas/expediente-creacion-mipyme-privada/01-ficha-proyecto-empresarial.md)
+- [Carta de designación de representante](docs/plantillas/expediente-creacion-mipyme-privada/02-carta-designacion-representante.md)
+- [Proyecto de estatutos SURL/SRL](docs/plantillas/expediente-creacion-mipyme-privada/03-proyecto-estatutos-surl-srl.md)
+- [Cuadro de socios y aportaciones](docs/plantillas/expediente-creacion-mipyme-privada/04-cuadro-socios-aportaciones.md)
+- [Lista de comprobación de solicitud](docs/plantillas/expediente-creacion-mipyme-privada/05-lista-comprobacion-solicitud.md)
+- [Registro de seguimiento del expediente](docs/plantillas/expediente-creacion-mipyme-privada/06-registro-seguimiento-expediente.md)
