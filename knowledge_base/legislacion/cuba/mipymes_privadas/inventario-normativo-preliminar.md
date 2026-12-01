@@ -21,7 +21,6 @@
 | Decreto-Ley 133/2026 | Modifica los DL 88, 89 y 90 | Central | G.O. 71 Ordinaria/2026, 2 de septiembre; identificador GOC-2026-475-O71. Texto localizado en reproducción de la edición; cotejo directo oficial y revisión completa de efectos pendientes |
 | Resolución INAENE 2/2026 | Procedimiento de creación, fusión, escisión y extinción | Central | G.O. 71 Ordinaria/2026, 2 de septiembre; identificador GOC-2026-478-O71. Texto localizado en reproducción de la edición; cotejo directo oficial y revisión de artículos/anexos pendientes |
 | Decreto 108/2024 del Consejo de Ministros | De la creación del Instituto Nacional de Actores Económicos no Estatales | Central / institucional | GOC-2024-447-O78; identificado en el sumario de la G.O. 78. Texto íntegro pendiente de extracción y cotejo |
-| Decreto 108/2024 del Consejo de Ministros | Procedimiento de atención, seguimiento y control a la actividad de cuidado de niños | Sectorial | Título localizado en índice secundario; comprobar contenido y ámbito si resulta pertinente |
 | Decreto 107/2024 del Consejo de Ministros | Actividades no autorizadas para Mipymes privadas, CNA y TCP | Histórica / sustituida | GOC-2024-446-O78; derogado por la disposición final tercera del Decreto 160/2026, según texto localizado en G.O. 62/2026 |
 | Decreto 160/2026 | Actividades no autorizadas o condicionadas | Central / objeto social | Verificar texto, anexos, derogaciones y concordancias |
 | Resolución BCC 98/2026 | Aportaciones dinerarias para constitución | Central / bancaria | G.O. 71 Ordinaria/2026, 2 de septiembre; identificador GOC-2026-476-O71. Texto íntegro y relación con Resolución INAENE 2/2026 pendientes de cotejo |
@@ -36,8 +35,8 @@
 | Resolución MFP 306/2023 | Régimen tributario, financiero y de precios | Complementaria | Verificar texto consolidado y modificaciones |
 | Resolución MFP 208/2026 | Incentivos fiscales | Complementaria | Delimitar beneficiarios y condiciones; verificar Gaceta No. 95 Ordinaria/2026 |
 | Resolución MEP 149/2024 | Aspectos de la contratación económica y procedimiento de licitación en las relaciones de entidades estatales con actores económicos no estatales | Complementaria / contratación | GOC-2024-451-O78; título localizado en sumario; verificar alcance y vigencia |
-| Resolución BCC 90/2024 | Créditos y servicios bancarios para cooperativas y empresas | Complementaria / bancaria | Título localizado en índice de G.O. 78/2024; cotejar texto y alcance |
-| Resolución BCC 89/2024 | Contratación económica y procedimiento de licitación | Complementaria / contratación | Título localizado en índice de G.O. 78/2024; cotejar texto y alcance |
+| Resolución BCC 90/2024 | Materia por identificar en el texto íntegro | Pendiente / bancaria | GOC-2024-449-O78; el sumario consultado no aporta título |
+| Resolución BCC 89/2024 | Materia por identificar en el texto íntegro | Pendiente / bancaria | GOC-2024-448-O78; el sumario consultado no aporta título |
 
 ## C. Normas laborales y de protección social
 
@@ -57,7 +56,8 @@
 | Resolución 55/2024 del Ministerio de Industrias | Procedimiento para la emisión del dictamen técnico de seguridad a los equipos de recreación | Sectorial | GOC-2024-456-O78; aplicar solo cuando la actividad económica lo requiera |
 | Resolución 272/2024 del Ministerio de Finanzas y Precios | Materia por identificar en el texto íntegro | Pendiente | GOC-2024-454-O78; el sumario consultado no aporta título |
 | Resolución 273/2024 del Ministerio de Finanzas y Precios | Materia por identificar en el texto íntegro | Pendiente | GOC-2024-455-O78; el sumario consultado no aporta título |
-| Resolución 66/2024 del Ministerio de Educación | Materia por identificar en el texto íntegro | Pendiente / sectorial | GOC-2024-452-O78; el sumario consultado no aporta título |\n| Resolución 194/2024 | Regulación sectorial; materia exacta pendiente | Pendiente | Identificar organismo, título, Gaceta y relación con Mipymes |
+| Resolución 66/2024 del Ministerio de Educación | Materia por identificar en el texto íntegro | Pendiente / sectorial | GOC-2024-452-O78; el sumario consultado no aporta título |
+| Resolución 194/2024 | Regulación sectorial; materia exacta pendiente | Pendiente | Identificar organismo, título, Gaceta y relación con Mipymes |
 | Decreto 141/2025 | Mipymes estatales de base tecnológica | Fuera del alcance funcional inicial | Conservar solo para evitar confusión y delimitar ámbito; no aplicar a privadas sin base expresa |
 
 ## E. Antecedentes históricos
