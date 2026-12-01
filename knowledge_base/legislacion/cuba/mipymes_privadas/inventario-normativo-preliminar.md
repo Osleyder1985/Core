@@ -17,12 +17,12 @@
 
 | Norma identificada | Materia preliminar | Clasificación | Estado de verificación |
 |---|---|---|---|
-| Decreto-Ley 88/2024 | Régimen jurídico de las Mipymes | Central | Verificar texto íntegro y versión vigente tras DL 133/2026 |
-| Decreto-Ley 133/2026 | Modifica los DL 88, 89 y 90 | Central | Cotejar Gaceta No. 71 Ordinaria/2026 y disposiciones transitorias |
-| Resolución INAENE 2/2026 | Procedimiento de creación, fusión, escisión y extinción | Central | Expediente preliminar en `resolucion-inaene-2-2026.md`; cotejo oficial pendiente |
-| Decreto 108/2024 | Creación/atribuciones del INAENE | Central / institucional | Verificar texto y vigencia |
+| Decreto-Ley 88/2024 | Régimen jurídico de las Mipymes | Central | Publicado en G.O. 78 Ordinaria/2024, GOC-2024-440-O78; texto modificado por DL 133/2026 y republicado/anotado y concordado en G.O. 12 Extraordinaria/2026, GOC-2026-496-ES12. Cotejo directo con portal oficial y revisión de alcance pendientes |
+| Decreto-Ley 133/2026 | Modifica los DL 88, 89 y 90 | Central | G.O. 71 Ordinaria/2026, 2 de septiembre; identificador GOC-2026-475-O71. Texto localizado en reproducción de la edición; cotejo directo oficial y revisión completa de efectos pendientes |
+| Resolución INAENE 2/2026 | Procedimiento de creación, fusión, escisión y extinción | Central | G.O. 71 Ordinaria/2026, 2 de septiembre; identificador GOC-2026-478-O71. Texto localizado en reproducción de la edición; cotejo directo oficial y revisión de artículos/anexos pendientes |
+| Decreto 108/2024 | Creación/atribuciones del INAENE | Central / institucional | Referencia localizada en G.O. 78 Ordinaria/2024; identificador GOC y texto íntegro por cotejar con fuente primaria |
 | Decreto 160/2026 | Actividades no autorizadas o condicionadas | Central / objeto social | Verificar texto, anexos, derogaciones y concordancias |
-| Resolución BCC 98/2026 | Depósito del capital inicial | Central / bancaria | Verificar texto íntegro y relación con arts. 17–19 de Resolución 2/2026 |
+| Resolución BCC 98/2026 | Aportaciones dinerarias para constitución | Central / bancaria | G.O. 71 Ordinaria/2026, 2 de septiembre; identificador GOC-2026-476-O71. Texto íntegro y relación con Resolución INAENE 2/2026 pendientes de cotejo |
 | Resolución 148/2024 | Procedimiento anterior relacionado con creación/trámites | Histórica / pendiente | Determinar expresamente vigencia, sustitución o derogación por Resolución 2/2026 |
 | Resolución 107/2024 | Actividades no autorizadas; título y emisor por confirmar | Pendiente | Identificación y efecto normativo sin validar |
 
@@ -75,7 +75,7 @@
 |---|---|---|
 | Gaceta Oficial No. 78 Ordinaria/2024 | 19 de agosto de 2024 | Paquete normativo de 2024 relacionado con actores económicos no estatales |
 | Gaceta Oficial No. 71 Ordinaria/2026 | 2 de septiembre de 2026 | DL 133/2026, Resolución BCC 98/2026, Resolución 30/2026 del MINED y Resolución INAENE 2/2026 |
-| Gaceta Oficial No. 12 Extraordinaria/2026 | 7 de septiembre de 2026 | Textos anotados/concordados señalados durante la investigación; identificar con precisión las normas y valor jurídico de la edición |
+| Gaceta Oficial No. 12 Extraordinaria/2026 | 7 de septiembre de 2026 | Decreto-Ley 88/2024 anotado y concordado (GOC-2026-496-ES12), junto con DL 89 y DL 90 anotados/concordados. Cotejar publicación oficial y precisar alcance jurídico |
 | Gaceta Oficial No. 62 Ordinaria/2026 | 28 de julio de 2026 | Decreto 160/2026, según el inventario inicial; cotejar |
 | Gaceta Oficial No. 95 Ordinaria/2026 | 16 de noviembre de 2026 | Resolución MFP 208/2026, según el inventario inicial; cotejar |
 
@@ -99,3 +99,15 @@ Para cada norma deben completarse, como mínimo, estos campos:
 ## H. Advertencia de uso
 
 Este catálogo recoge referencias identificadas en una fase de investigación. Algunas entradas tienen título, organismo o alcance incompletos. El sistema no debe responder basándose exclusivamente en este inventario ni inferir vigencia a partir de su presencia. Antes de usar una norma como fundamento de una respuesta jurídica, debe recuperarse el texto oficial, verificar su vigencia a la fecha relevante y citar el artículo aplicable.
+
+
+## I. Actualización de localización documental (30 de noviembre de 2026)
+
+Se identificaron los siguientes identificadores GOC en reproducciones de las ediciones de la Gaceta:
+- Decreto-Ley 88/2024 original: GOC-2024-440-O78.
+- Decreto-Ley 133/2026: GOC-2026-475-O71.
+- Resolución BCC 98/2026: GOC-2026-476-O71.
+- Resolución INAENE 2/2026: GOC-2026-478-O71.
+- Decreto-Ley 88/2024 anotado y concordado: GOC-2026-496-ES12.
+
+Esta actualización registra metadatos localizados, no certifica por sí misma autenticidad del archivo descargado, vigencia ni aplicabilidad. El estado de cotejo directo con la fuente primaria sigue pendiente. Véase [Cierre del corpus jurídico piloto de Core v1](../../../docs/planificacion/cierre-corpus-piloto-v1.md).
