@@ -15,7 +15,7 @@ Se localizaron reproducciones y fichas de las siguientes publicaciones de la Gac
 | Decreto-Ley 133/2026 | G.O. 71 Ordinaria, 02-09-2026 | GOC-2026-475-O71 | Modifica DL 88, 89 y 90 | Texto localizado en reproducción de la edición; cotejo directo oficial pendiente |
 | Resolución INAENE 2/2026 | G.O. 71 Ordinaria, 02-09-2026 | GOC-2026-478-O71 | Procedimiento de creación, fusión, escisión y extinción | Texto localizado en reproducción de la edición; cotejo directo oficial pendiente |
 | Resolución BCC 98/2026 | G.O. 71 Ordinaria, 02-09-2026 | GOC-2026-476-O71 | Aportaciones dinerarias para constitución | Ficha y publicación identificadas; cotejo íntegro pendiente |
-| Decreto 108/2024 | G.O. 78 Ordinaria, 19-08-2024 | Identificador por cotejar | Creación y atribuciones del INAENE | Referencia localizada; cotejo íntegro pendiente |
+| Resolución 66/2024 del Ministerio de Educación | G.O. 78 Ordinaria, 19-08-2024 | Identificador por cotejar | Creación del INAENE | Referencia localizada en el índice de la edición; cotejo íntegro pendiente |
 | Decreto-Ley 88/2024, anotado y concordado | G.O. 12 Extraordinaria, 07-09-2026 | GOC-2026-496-ES12 | Texto actualizado, revisado y concordado tras DL 133/2026 | Texto localizado en reproducción de la edición; cotejo directo oficial y alcance jurídico pendientes |
 
 ## 2. Hallazgo importante sobre el Decreto-Ley 88/2024
@@ -34,7 +34,7 @@ Core debe conservar los tres hitos y no sobrescribir el texto original. Antes de
 ### Prioridad 1 — Constitución
 - DL 88/2024 en su versión temporalmente aplicable, DL 133/2026 y texto anotado/concordado.
 - Resolución INAENE 2/2026.
-- Decreto 108/2024.
+- Resolución 66/2024 del Ministerio de Educación.
 - Resolución BCC 98/2026.
 - Normas que regulen actividades prohibidas, condicionadas o sujetas a autorización, una vez identificadas y cotejadas.
 
@@ -103,4 +103,13 @@ Por tanto:
 
 El corpus piloto no se declara cerrado en esta etapa. Se declara **seleccionado provisionalmente** con un núcleo de seis instrumentos/publicaciones y una ruta de cotejo definida.
 
-La siguiente tarea concreta es obtener y preservar las publicaciones oficiales de G.O. 71/2026 y G.O. 12 Extraordinaria/2026, y después cotejar la G.O. 78/2024. Una vez cerradas esas publicaciones se podrá construir la primera tabla de artículos y relaciones normativas confiables.
+La siguiente tarea concreta es obtener y preservar las publicaciones oficiales de G.O. 71/2026 y G.O. 12 Edición Especial/2026, y después cotejar la G.O. 78/2024. Una vez cerradas esas publicaciones se podrá construir la primera tabla de artículos y relaciones normativas confiables.
+
+
+## 9. Corrección de identificación normativa
+
+La consulta del índice de la Gaceta Oficial No. 78 Ordinaria/2024 reveló una asignación incorrecta en el inventario anterior: el Decreto 108/2024 aparece identificado como norma del Consejo de Ministros relativa al procedimiento de atención, seguimiento y control de la actividad de cuidado de niños; no debe describirse como norma de creación del INAENE.
+
+El mismo índice identifica la Resolución 66/2024 del Ministerio de Educación como “De la Creación del Instituto Nacional de Actores Económicos no Estatales”. Por ello, la Resolución 66/2024 pasa a ser el instrumento que debe investigarse para la base institucional del INAENE. La referencia contenida en los POR CUANTO de la Resolución INAENE 2/2026 a un Decreto 108/2024 como norma de creación requiere cotejo directo con el texto oficial, pues no coincide con el título que muestra el índice de la Gaceta 78.
+
+Esta discrepancia se registra como incidencia jurídica abierta. No se resuelve por inferencia ni se modifica el texto de la Resolución INAENE 2/2026 sin cotejar el original. Fuente de localización: índice de G.O. 78 Ordinaria/2024, reproducción secundaria; no constituye cotejo de fuente primaria.
