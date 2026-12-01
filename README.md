@@ -20,3 +20,7 @@ El primer expediente incorporado se centra en las Mipymes privadas en Cuba:
 - [Motor de razonamiento jurídico v1 — propuesta funcional](docs/arquitectura/motor-razonamiento-juridico-v1.md)
 - [Orquestador central de Core v1 — propuesta funcional](docs/arquitectura/orquestador-central-v1.md)
 - [Prototipo funcional de Core v1 — alcance y criterios de aceptación](docs/arquitectura/prototipo-funcional-v1.md)
+
+## Funcionalidades
+
+- [Asesor jurídico digital para la creación de una Mipyme privada en Cuba](docs/funcionalidades/asesor-juridico-creacion-mipyme-privada.md)
