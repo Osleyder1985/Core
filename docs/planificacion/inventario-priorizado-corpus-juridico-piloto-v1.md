@@ -195,3 +195,10 @@ El cierre será **por escenario y materia**, no una declaración de que toda la 
 ## 13. Decisión de trabajo
 
 Este inventario establece el orden de investigación y los bloqueos. No acredita que las fuentes oficiales hayan sido descargadas ni cotejadas. El siguiente trabajo debe ser el **Lote A**, empezando por localizar y preservar los PDF oficiales de la G.O. 71/2026, cotejar los tres instrumentos prioritarios y documentar cada resultado con su evidencia.
+
+
+### Estado documental actualizado — Lote A
+
+El PDF de la **Gaceta Oficial No. 71 Ordinaria/2026** (34 páginas) fue consultado directamente desde el dominio institucional mediante el enlace difundido por el canal del Banco Central de Cuba: https://www.gacetaoficial.gob.cu/sites/default/files/goc-2026-o71_0.pdf. Se verificó en ese PDF el sumario y el texto de DL 133/2026, Resolución BCC 98/2026, Resolución MINED 30/2026 y Resolución INAENE 2/2026. El archivo binario no pudo preservarse en esta sesión y no se calculó SHA-256; por ello se registra como **ORIGINAL_OFICIAL_CONSULTADO**, sin elevarlo aún a INTEGRIDAD_COMPROBADA ni TEXTO_COTEJADO.
+
+La G.O. 12 Especial/2026 y la G.O. 62 Ordinaria/2026 permanecen en **LOCALIZADA_SECUNDARIA** hasta obtener sus PDF oficiales. Véase el [registro detallado del Lote A](registro-cotejo-preliminar-lote-a-gacetas-71-y-12-2026.md).
