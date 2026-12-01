@@ -58,3 +58,8 @@ Paquete de plantillas de trabajo para que el Asesor Jurídico prepare y controle
 ## Diccionario maestro de datos
 
 - [Diccionario maestro de datos del expediente v1](docs/arquitectura/diccionario-maestro-datos-expediente-v1.md) — catálogo de campos, finalidad, clasificación, origen, verificación, validaciones y documentos dependientes.
+
+
+## Cumplimiento jurídico por actividad económica
+
+- [Matriz de cumplimiento jurídico por actividad económica v1](docs/arquitectura/matriz-cumplimiento-juridico-actividad-economica-v1.md) — diseño para analizar permisos, prohibiciones, restricciones y condiciones sectoriales por actividad.
