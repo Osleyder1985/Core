@@ -20,7 +20,7 @@
 | Decreto-Ley 88/2024 | Régimen jurídico de las Mipymes | Central | Publicado en G.O. 78 Ordinaria/2024, GOC-2024-440-O78; texto modificado por DL 133/2026 y republicado/anotado y concordado en G.O. 12 Extraordinaria/2026, GOC-2026-496-ES12. Cotejo directo con portal oficial y revisión de alcance pendientes |
 | Decreto-Ley 133/2026 | Modifica los DL 88, 89 y 90 | Central | G.O. 71 Ordinaria/2026, 2 de septiembre; identificador GOC-2026-475-O71. Texto localizado en reproducción de la edición; cotejo directo oficial y revisión completa de efectos pendientes |
 | Resolución INAENE 2/2026 | Procedimiento de creación, fusión, escisión y extinción | Central | G.O. 71 Ordinaria/2026, 2 de septiembre; identificador GOC-2026-478-O71. Texto localizado en reproducción de la edición; cotejo directo oficial y revisión de artículos/anexos pendientes |
-| Decreto 108/2024 | Creación/atribuciones del INAENE | Central / institucional | Referencia localizada en G.O. 78 Ordinaria/2024; identificador GOC y texto íntegro por cotejar con fuente primaria |
+| Resolución 66/2024 del Ministerio de Educación | Creación del Instituto Nacional de Actores Económicos no Estatales | Central / institucional | Índice de G.O. 78 Ordinaria/2024 la identifica con este título; texto íntegro, identificador GOC y vigencia por cotejar |\n| Decreto 108/2024 del Consejo de Ministros | Procedimiento de atención, seguimiento y control a la actividad de cuidado de niños | Sectorial / no es norma de creación del INAENE según el índice de G.O. 78/2024 | Título localizado en índice secundario; comprobar contenido y ámbito si resulta pertinente |
 | Decreto 160/2026 | Actividades no autorizadas o condicionadas | Central / objeto social | Verificar texto, anexos, derogaciones y concordancias |
 | Resolución BCC 98/2026 | Aportaciones dinerarias para constitución | Central / bancaria | G.O. 71 Ordinaria/2026, 2 de septiembre; identificador GOC-2026-476-O71. Texto íntegro y relación con Resolución INAENE 2/2026 pendientes de cotejo |
 | Resolución 148/2024 | Procedimiento anterior relacionado con creación/trámites | Histórica / pendiente | Determinar expresamente vigencia, sustitución o derogación por Resolución 2/2026 |
@@ -51,7 +51,7 @@
 |---|---|---|---|
 | Resolución 30/2026 del Ministerio de Educación | Procedimiento de atención y control de determinadas actividades educativas de actores no estatales | Sectorial | Verificar actividades, requisitos y alcance subjetivo |
 | Resolución 245/2024 | Regulación sectorial; materia exacta pendiente | Pendiente | Identificar organismo, título, Gaceta y relación con Mipymes |
-| Resolución 66/2024 | Regulación sectorial; materia exacta pendiente | Pendiente | Identificar organismo, título, Gaceta y relación con Mipymes |
+| Resolución 66/2024 del Ministerio de Educación | Creación del INAENE | Central / institucional | Identificada en el índice de G.O. 78 Ordinaria/2024; cotejo del texto íntegro pendiente |
 | Resolución 194/2024 | Regulación sectorial; materia exacta pendiente | Pendiente | Identificar organismo, título, Gaceta y relación con Mipymes |
 | Decreto 141/2025 | Mipymes estatales de base tecnológica | Fuera del alcance funcional inicial | Conservar solo para evitar confusión y delimitar ámbito; no aplicar a privadas sin base expresa |
 
@@ -75,7 +75,7 @@
 |---|---|---|
 | Gaceta Oficial No. 78 Ordinaria/2024 | 19 de agosto de 2024 | Paquete normativo de 2024 relacionado con actores económicos no estatales |
 | Gaceta Oficial No. 71 Ordinaria/2026 | 2 de septiembre de 2026 | DL 133/2026, Resolución BCC 98/2026, Resolución 30/2026 del MINED y Resolución INAENE 2/2026 |
-| Gaceta Oficial No. 12 Extraordinaria/2026 | 7 de septiembre de 2026 | Decreto-Ley 88/2024 anotado y concordado (GOC-2026-496-ES12), junto con DL 89 y DL 90 anotados/concordados. Cotejar publicación oficial y precisar alcance jurídico |
+| Gaceta Oficial No. 12 Edición Especial/2026 | 7 de septiembre de 2026 | Decreto-Ley 88/2024 anotado y concordado (GOC-2026-496-ES12), junto con DL 89 y DL 90 anotados/concordados. Cotejar publicación oficial y precisar alcance jurídico |
 | Gaceta Oficial No. 62 Ordinaria/2026 | 28 de julio de 2026 | Decreto 160/2026, según el inventario inicial; cotejar |
 | Gaceta Oficial No. 95 Ordinaria/2026 | 16 de noviembre de 2026 | Resolución MFP 208/2026, según el inventario inicial; cotejar |
 
@@ -111,3 +111,14 @@ Se identificaron los siguientes identificadores GOC en reproducciones de las edi
 - Decreto-Ley 88/2024 anotado y concordado: GOC-2026-496-ES12.
 
 Esta actualización registra metadatos localizados, no certifica por sí misma autenticidad del archivo descargado, vigencia ni aplicabilidad. El estado de cotejo directo con la fuente primaria sigue pendiente. Véase [Cierre del corpus jurídico piloto de Core v1](../../../../docs/planificacion/cierre-corpus-piloto-v1.md).
+
+
+## J. Corrección de identificación institucional
+
+El índice localizado de la G.O. 78 Ordinaria/2024 identifica:
+- **Resolución 66/2024 del Ministerio de Educación:** “De la Creación del Instituto Nacional de Actores Económicos no Estatales”.
+- **Decreto 108/2024 del Consejo de Ministros:** “Procedimiento para la atención, seguimiento y control a la actividad de cuidado de niños”.
+
+Por tanto, se corrige la clasificación anterior que atribuía al Decreto 108/2024 la creación del INAENE. La Resolución INAENE 2/2026 contiene en sus POR CUANTO una referencia al Decreto 108, de 2 de agosto de 2024, como acto de creación del Instituto; esa discrepancia queda abierta para cotejo del texto oficial y no se resuelve por conjetura. La Resolución 66/2024 se incorpora como norma institucional central pendiente de cotejo íntegro.
+
+También se normaliza la denominación de la Gaceta No. 12 de 2026 como **Edición Especial**, no “Extraordinaria”. La identificación del índice procede de una reproducción secundaria y no sustituye la verificación del documento original en la Gaceta Oficial.
