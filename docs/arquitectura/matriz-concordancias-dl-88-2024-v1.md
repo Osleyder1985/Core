@@ -435,7 +435,7 @@ No se debe sobrescribir la versión original con el texto consolidado. Cada art�
 
 - Obtener los archivos originales de las tres publicaciones directamente desde la Gaceta Oficial o una copia cuya autenticidad pueda verificarse.
 - Extraer íntegramente el DL 133/2026, incluidos los artículos posteriores al artículo 2, disposiciones finales y transitorias.
-- Comparar, uno por uno, los 20 artículos modificados con el texto original del DL 88.
+- Revisar la comparación sustantiva de los 21 artículos modificados y cerrar las incidencias pendientes.
 - Registrar para cada artículo el texto anterior, texto nuevo, naturaleza del cambio y efecto.
 - Cotejar los artículos 16 a 24 con la Resolución INAENE 2/2026 y la Resolución BCC 98/2026.
 - Cotejar el artículo 17 con el Decreto 160/2026 y las normas sectoriales aplicables.
@@ -455,4 +455,173 @@ Estas direcciones son referencias de localización y consulta, no se etiquetan c
 
 **Matriz v1: creada como instrumento de trabajo. No aprobada jurídicamente.**
 
-Se considera verificada únicamente la identificación bibliográfica de las publicaciones y la enumeración de los veinte artículos del DL 88 expresamente modificados por el artículo 2 del DL 133, sobre la base de las reproducciones consultadas. La reconstrucción sustantiva artículo por artículo permanece pendiente.
+Se considera verificada únicamente la identificación bibliográfica de las publicaciones y la enumeración de los veintiún artículos del DL 88 expresamente modificados por el artículo 2 del DL 133, sobre la base de las reproducciones consultadas. La reconstrucción sustantiva artículo por artículo permanece pendiente.
+
+
+## 2.9 Tercera comparación sustantiva: artículos 33, 34, 50, 54, 55, 57, 83, 88 y 100
+
+**Base documental:** texto original del DL 88/2024 (GOC-2024-440-O78) y texto modificativo del DL 133/2026 (GOC-2026-475-O71), localizados en reproducciones digitales de las publicaciones. Se contrastó además la estructura con la publicación anotada y concordada GOC-2026-496-ES12. El cotejo directo de los archivos obtenidos del portal institucional de la Gaceta Oficial continúa pendiente.
+
+### Artículo 33 — Contenido obligatorio de los estatutos sociales
+
+**Texto original (2024):**
+- Los estatutos formaban parte de la escritura de constitución e incluían denominación, objeto social, duración, fecha de cierre del ejercicio, domicilio, capital y participaciones, organización y funciones de los órganos, valores éticos, acuerdos, distribución de utilidades, pérdidas, disolución y liquidación, prevención del bloqueo societario y otras cuestiones no imperativas.
+- No enumeraba expresamente el inicio de operaciones, asistencia telemática a la junta, voto a distancia ni restricciones a la transmisión inter vivos o mortis causa y adquisición preferente sobre participaciones del socio fallecido.
+
+**Nueva redacción (DL 133/2026):**
+- Mantiene los elementos esenciales anteriores y añade expresamente el inicio de las operaciones.
+- Incorpora la asistencia telemática a las juntas y el voto por medios de comunicación a distancia.
+- Añade restricciones a la libre transmisibilidad de participaciones inter vivos o mortis causa y el derecho de adquisición preferente respecto de las participaciones del socio fallecido, en los términos del propio artículo.
+- Reordena los incisos y amplía el catálogo de contenido estatutario.
+
+**Efecto y regla para Core:** la plantilla de estatutos debe incorporar como campos de comprobación los elementos añadidos, sin convertir todas las opciones estatutarias en cláusulas redactadas de forma idéntica. En particular, el sistema debe advertir que las restricciones de transmisión y el derecho de adquisición preferente requieren una formulación coherente con las reglas sucesorias, el régimen económico matrimonial y el resto de la legislación aplicable. No debe sugerir que los estatutos pueden contradecir normas imperativas.
+
+### Artículo 34 — Libros sociales y registro de socios
+
+**Texto original (2024):**
+- Permitía que los órganos de las Mipymes aprobaran los reglamentos que consideraran necesarios para ordenar su vida interna.
+
+**Nueva redacción (DL 133/2026):**
+- El apartado 1 obliga a llevar libros de actas de la Junta General de Socios, del órgano de administración y libro de registro de socios.
+- El apartado 2 admite soporte papel o electrónico y exige inscripción notarial o del Registro Mercantil, según corresponda.
+- El apartado 3 detalla los datos del libro de registro de socios: participaciones, titular originario, identificación o denominación del titular, nacionalidad, transmisiones sucesivas, identidad y domicilio.
+- El apartado 4 atribuye al órgano de administración la modificación o actualización de los datos personales y define el libro como informativo y probatorio.
+- El apartado 5 reconoce a cualquier socio el derecho a examinar el libro y obtener certificación de sus participaciones.
+
+**Efecto identificable:** se sustituye el contenido anterior del artículo 34 por obligaciones societarias documentales concretas. La facultad de aprobar reglamentos internos aparece ahora en el artículo 33.2 modificado. Core debe evitar mantener el antiguo artículo 34 como regla vigente y separar: (i) obligación de llevar libros, (ii) soporte, (iii) formalidad de inscripción, (iv) contenido del registro y (v) derechos de acceso y certificación de los socios.
+
+### Artículo 50 — Alcance de la responsabilidad social empresarial
+
+**Texto original (2024):**
+- Definía la responsabilidad social empresarial como compromisos voluntarios dirigidos a trabajadores y familia, sociedad y medio ambiente.
+- Enumeraba capacitación, formación, empleo inclusivo, estímulos a trabajadores y jubilados, energías renovables, tratamiento de desechos, reducción de emisiones, biodiversidad, reciclaje, economía circular, protección de consumidores, programas comunitarios y donaciones ante desastres.
+
+**Nueva redacción (DL 133/2026):**
+- Mantiene el carácter voluntario de los compromisos y los dirige a trabajadores y familia, sociedad y medio ambiente.
+- Reorganiza y amplía las áreas enumeradas: capacitación, formación y empleo de mujeres, jóvenes y personas con discapacidad; atención a trabajadores y jubilados; acciones ambientales; programas comunitarios y atención a grupos vulnerables; respaldo a instituciones de salud, educación, cultura y deporte; apoyo al transporte público y sanitario, higiene comunal y saneamiento; y donaciones o apoyo ante desastres.
+- El nuevo texto no reproduce literalmente la referencia autónoma a protección de los derechos de los consumidores que figuraba en el inciso c) anterior.
+
+**Efecto y cautela:** se amplía y concreta el catálogo de acciones voluntarias. La omisión de una mención en el artículo 50 no deroga por sí sola obligaciones de protección al consumidor establecidas en otras normas. Core debe distinguir estas acciones voluntarias adicionales de las obligaciones legales exigibles, tal como indica el propio artículo al calificarlas de adicionales al cumplimiento del objeto social y del ordenamiento.
+
+### Artículo 54 — Quiénes pueden ser socios
+
+**Texto original (2024):**
+- Para empresas privadas: personas naturales cubanas con residencia efectiva en el territorio nacional y extranjeros con residencia permanente en Cuba, mayores de 18 años.
+- Admitía excepcionalmente a menores que adquirieran la condición por transmisión mortis causa.
+- Para empresas estatales, mixtas y de organizaciones políticas, de masas y sociales, remitía a las categorías de personas jurídicas o entidades allí descritas.
+
+**Nueva redacción (DL 133/2026):**
+- Para empresas privadas, admite personas naturales cubanas residentes en el territorio nacional o en el exterior y extranjeros residentes permanentes en Cuba, siempre mayores de 18 años.
+- Mantiene la excepción de menores que adquieren la condición por transmisión mortis causa, con sujeción a la legislación vigente.
+- Expresa que una persona natural puede ser socio de más de una empresa comprendida en el ámbito del DL 88 modificado.
+- Para empresas estatales remite a las personas jurídicas definidas en las disposiciones específicas del sistema empresarial estatal; para las mixtas, a la asociación de entidades de diferentes formas de propiedad; y para las de organizaciones políticas, de masas y sociales, a las personas jurídicas de estas o a la propia organización.
+
+**Efecto identificable:** se elimina el requisito de residencia efectiva en Cuba para los ciudadanos cubanos que pretendan ser socios y se reconoce expresamente la posibilidad de participar en más de una empresa. Core no debe extender esta posibilidad a administradores sin revisar el artículo 88, ni confundir residencia en el exterior con la situación migratoria o fiscal de la persona para otros efectos jurídicos.
+
+### Artículo 55 — Incompatibilidades para ser socio
+
+**Texto original (2024):**
+- Ser socio de otra Mipyme.
+- Para socios de Mipymes privadas, desempeñarse como cuadro o funcionario estatal o gubernamental, o ejercer determinados cargos electivos profesionales.
+- Haber sido sancionado por delitos incompatibles con la actividad solicitada o relacionados con corrupción, durante el cumplimiento de la sanción.
+- Otras limitaciones legales.
+
+**Nueva redacción (DL 133/2026):**
+- Mantiene la incompatibilidad relativa a determinados cargos estatales o gubernamentales y cargos electivos profesionales.
+- Añade tener deudas con el banco o con el presupuesto del Estado.
+- Reformula la incompatibilidad penal: se refiere a delitos incompatibles con la actividad solicitada durante el cumplimiento de sanciones; establece una regla específica más estricta para delitos relacionados con servicios de cuidado a niños y personas con vulnerabilidad, respecto de los cuales no pueden solicitar la condición de socio.
+- Mantiene otras limitaciones previstas en la legislación vigente.
+- No reproduce la incompatibilidad general de ser socio de otra Mipyme que figuraba en el texto original, en correspondencia con la nueva autorización expresa del artículo 54.
+
+**Efecto y cautela:** la pluralidad de participaciones deja de estar prohibida por el artículo 55 y pasa a estar expresamente permitida por el artículo 54. La existencia de deudas bancarias o con el presupuesto se incorpora como incompatibilidad y requiere determinar el alcance de “tener deudas” conforme a las normas y procedimientos aplicables; Core no debe inventar umbrales, excepciones ni mecanismos de certificación. La excepción penal especial debe reproducirse con precisión, sin extenderla a delitos o actividades no mencionados.
+
+### Artículo 57 — Incorporación de nuevos socios
+
+**Texto original (2024):**
+- Para empresas privadas y mixtas, la Junta General de Socios decidía la incorporación; esta se hacía efectiva con la inscripción de la escritura notarial en el Registro Mercantil.
+- Para empresas estatales y de organizaciones políticas, de masas y sociales, la aprobación correspondía al Ministerio de Economía y Planificación o a la organización respectiva.
+
+**Nueva redacción (DL 133/2026):**
+- Mantiene la decisión de la Junta General de Socios para empresas privadas y mixtas.
+- Mantiene que la incorporación se hace efectiva con la inscripción en el Registro Mercantil de la escritura notarial.
+- Para las estatales y las de organizaciones políticas, de masas y sociales, atribuye la decisión a la entidad que las crea.
+
+**Efecto identificable:** para las empresas privadas y mixtas se conserva el núcleo del procedimiento societario. Para las demás formas de propiedad cambia la formulación de la autoridad competente, que deja de mencionar de modo general al MEP y remite a la entidad creadora. No aplicar este último régimen a una sociedad privada.
+
+### Artículo 83 — Funciones del órgano de administración
+
+**Texto original (2024):**
+- Enumeraba la administración de bienes y estructura, suscripción de contratos, cuentas bancarias, documentos mercantiles, reglamentos y contabilidad, información y estados financieros a la Junta, propuesta de distribución de utilidades y reservas, registro de titulares y traspasos de participaciones, plan de negocios, manuales de control interno y propuesta de transformación o liquidación.
+
+**Nueva redacción (DL 133/2026):**
+- Mantiene las funciones de gestión patrimonial, contratación, gestión bancaria, documentos mercantiles, reglamentación interna y contabilidad, información financiera a la Junta, propuesta de distribución de utilidades y reservas, registro y custodia de la información de socios y propuesta de plan de negocios.
+- Explicita la obligación de declarar y actualizar el beneficiario final de la sociedad, sin perjuicio de que pueda hacerlo el socio por sí.
+- Mantiene la aprobación de manuales y procedimientos de control interno.
+- En la propuesta de transformación o liquidación añade la solicitud de publicación oficial una vez aprobada por la Junta.
+- Reordena la lista y ajusta la redacción de varias funciones.
+
+**Efecto identificable:** Core debe añadir el beneficiario final como obligación funcional expresa del órgano de administración y relacionarla con la normativa específica sobre identificación y actualización de beneficiarios finales. También debe registrar la secuencia propuesta de transformación/liquidación → análisis y aprobación por la Junta → solicitud de publicación oficial. No debe presentar la propuesta del administrador como decisión final: la competencia de aprobación sigue en la Junta según el texto.
+
+### Artículo 88 — Incompatibilidades para ser administrador
+
+**Texto original (2024):**
+- Ser menor de edad.
+- Ser administrador de otra Mipyme.
+- Desempeñarse como cuadro o funcionario del Estado o del Gobierno, o ocupar cargos electivos profesionales en un órgano estatal.
+- Haber sido sancionado por delitos incompatibles con la actividad de la Mipyme, incluidos los asociados a corrupción, durante el cumplimiento de sanciones.
+- Otras limitaciones estatutarias o legales.
+
+**Nueva redacción (DL 133/2026):**
+- Mantiene la minoría de edad como incompatibilidad.
+- Mantiene las incompatibilidades por determinados cargos estatales o gubernamentales y cargos electivos profesionales.
+- Mantiene la incompatibilidad penal por delitos incompatibles con la actividad durante el cumplimiento de sanciones, con una regla especial para delitos relacionados con servicios de cuidado a niños y personas con vulnerabilidad, cuyos sancionados no pueden ejercer como administradores.
+- Mantiene otras limitaciones estatutarias o legales.
+- No reproduce la incompatibilidad general de administrar otra empresa que aparecía en el texto original.
+
+**Efecto y cautela:** desaparece del artículo 88 la prohibición general de administrar más de una empresa. Esto no elimina deberes de diligencia y lealtad, reglas sobre conflictos de intereses ni incompatibilidades sectoriales que puedan establecer otras normas. Core debe tratar separadamente la capacidad para ser socio (art. 54), las incompatibilidades para ser socio (art. 55) y las incompatibilidades para administrar (art. 88).
+
+### Artículo 100 — Solución de conflictos
+
+**Texto original (2024):**
+- Los conflictos entre socios o entre estos y la empresa se resolvían conforme a estatutos y legislación vigente por el tribunal competente.
+- Los conflictos laborales se regían por la legislación laboral.
+- Los conflictos entre la empresa y terceros se resolvían conforme a la legislación vigente.
+- Permitía prever sometimiento previo a métodos alternos de solución de conflictos.
+
+**Nueva redacción (DL 133/2026):**
+- Los conflictos entre socios o entre estos y la propia empresa se resuelven, según la legislación vigente, por el tribunal competente; ya no reproduce la referencia expresa a los estatutos sociales en este apartado.
+- Mantiene la remisión de los conflictos laborales a la legislación laboral vigente.
+- Mantiene la remisión de conflictos con terceros a la legislación vigente.
+- Mantiene la posibilidad de prever el sometimiento previo a métodos alternos de solución de conflictos, ahora con referencia a la legislación vigente.
+
+**Efecto y cautela:** se conserva la vía judicial como referencia expresa y la posibilidad de métodos alternos. La supresión de la mención expresa a los estatutos en el apartado 1 no permite concluir que los estatutos carezcan de relevancia para organizar mecanismos internos o pactos permitidos; Core debe consultar la legislación vigente y el texto estatutario concreto, sin inventar una cláusula arbitral o una vía alternativa obligatoria.
+
+## 2.10 Tabla de cambios resumidos de la tercera tanda
+
+| Artículo | Cambio principal | Consecuencia funcional para Core |
+|---|---|---|
+| 33 | Amplía el contenido estatutario: inicio de operaciones, participación telemática, voto a distancia y transmisión mortis causa/inter vivos | Lista de control de estatutos y validación de cláusulas |
+| 34 | Sustituye la facultad general de aprobar reglamentos por obligación de llevar libros sociales y registro de socios | Control documental, formalidades y derechos de acceso |
+| 50 | Reordena y amplía acciones voluntarias de responsabilidad social | Distinguir compromisos voluntarios de obligaciones legales |
+| 54 | Permite socios cubanos residentes en el exterior y participación en varias empresas | Validación de elegibilidad y pluralidad de participaciones |
+| 55 | Elimina incompatibilidad general por ser socio de otra empresa; añade deudas bancarias/presupuestarias y regla penal específica | Lista de incompatibilidades con revisión de deudas y antecedentes |
+| 57 | Conserva decisión de Junta para privadas/mixtas; ajusta autoridad para estatales y organizaciones | Flujo diferenciado por forma de propiedad |
+| 83 | Incorpora declaración/actualización de beneficiario final y publicación oficial tras aprobación de transformación/liquidación | Tareas y alertas del órgano de administración |
+| 88 | Elimina incompatibilidad general de administrar otra empresa y reformula supuestos penales | Evaluación separada de socio y administrador |
+| 100 | Mantiene tribunal y métodos alternos; cambia la referencia expresa a estatutos | Clasificación de conflictos y vías de solución |
+
+## 2.11 Incidencias y controles derivados de la tercera tanda
+
+1. **Estatutos y transmisión de participaciones:** los nuevos incisos del artículo 33 sobre restricciones y adquisición preferente mortis causa deben coordinarse con los artículos sobre transmisión, sucesión y régimen económico matrimonial. No redactar cláusulas modelo definitivas sin cotejar esas normas.
+2. **Libros sociales:** el artículo 34 introduce deberes documentales que deben convertirse en una lista de cumplimiento; la inscripción notarial o registral depende del libro y del supuesto, por lo que no debe generalizarse una única formalidad.
+3. **Pluralidad de empresas:** los artículos 54 y 55 permiten que una persona natural sea socio de varias empresas; el artículo 88 ya no incluye la prohibición general de administrar otra empresa. Verificar, no obstante, incompatibilidades especiales y conflictos de intereses.
+4. **Deudas:** el artículo 55 incorpora deudas con el banco o el presupuesto como incompatibilidad. El corpus debe localizar cómo se acredita, a qué deudas alcanza y si existen reglas complementarias; mientras no se determine, el motor debe exponer la regla y señalar la cuestión pendiente.
+5. **Delitos y servicios sensibles:** los artículos 55 y 88 contienen una excepción específica relativa a servicios de cuidado a niños y personas con vulnerabilidad. La aplicación debe respetar el sujeto (socio/administrador), la conducta y el momento de cumplimiento de la sanción.
+6. **Beneficiario final:** el artículo 83 obliga al órgano de administración a declarar y actualizar conforme a la legislación. Incorporar las normas complementarias de beneficiario final antes de automatizar plazos, formularios o sujetos obligados.
+7. **Responsabilidad social:** el catálogo del artículo 50 es de acciones voluntarias adicionales; no sustituye las obligaciones laborales, ambientales, de consumo ni otras exigencias legales.
+8. **Conflictos:** el artículo 100 no crea por sí solo un procedimiento arbitral ni desplaza la jurisdicción competente; la posibilidad de métodos alternos depende de lo previsto en la legislación vigente.
+
+## 2.12 Corrección del recuento de artículos modificados
+
+El artículo 2 del DL 133/2026 enumera **21 artículos** del DL 88/2024 modificados expresamente, no 20. El recuento se verifica así: 3, 4, 7, 9 y 12 (5); 16, 17, 18, 19, 21, 22 y 24 (7; acumulado 12); 33 y 34 (2; acumulado 14); 50 (1; acumulado 15); 54, 55 y 57 (3; acumulado 18); 83 y 88 (2; acumulado 20); y 100 (1; acumulado 21). Se corrigen las referencias aritméticas anteriores en esta matriz. La enumeración del propio artículo 2 es el control definitivo.
+
