@@ -25,14 +25,14 @@ No debe tratarse el texto original publicado en agosto de 2024 como si fuera por
 La secuencia documental localizada es:
 1. Decreto-Ley 88/2024, publicado en G.O. 78 Ordinaria de 19 de agosto de 2024.
 2. Decreto-Ley 133/2026, publicado en G.O. 71 Ordinaria de 2 de septiembre de 2026, que modifica numerosos artículos y la denominación del DL 88, además de establecer otras disposiciones.
-3. Texto del Decreto-Ley 88/2024 anotado y confrontado, publicado en G.O. 12 Extraordinaria de 7 de septiembre de 2026, identificado como GOC-2026-496-ES12 y publicado en cumplimiento de la disposición final sexta del DL 133/2026; debe estudiarse su alcance como texto anotado y confrontado.
+3. Texto del Decreto-Ley 88/2024 anotado y confrontado, publicado en G.O. 12 Edición Especial de 7 de septiembre de 2026, identificado como GOC-2026-496-ES12 y publicado en cumplimiento de la disposición final sexta del DL 133/2026; debe estudiarse su alcance como texto anotado y confrontado.
 
-Core debe conservar los tres hitos y no sobrescribir el texto original. Antes de asignar efectos jurídicos al texto anotado y concordado, debe cotejar su publicación y determinar con precisión su función normativa: texto actualizado/republicado, notas de concordancia y modificaciones incorporadas. El instrumento modificativo y sus disposiciones de entrada en vigor siguen siendo referencias jurídicas esenciales.
+Core debe conservar los tres hitos y no sobrescribir el texto original. Antes de asignar efectos jurídicos al texto anotado y confrontado, debe cotejar su publicación y determinar con precisión su función normativa: texto actualizado/republicado, notas de concordancia y modificaciones incorporadas. El instrumento modificativo y sus disposiciones de entrada en vigor siguen siendo referencias jurídicas esenciales.
 
 ## 3. Núcleo propuesto para la primera prueba
 
 ### Prioridad 1 — Constitución
-- DL 88/2024 en su versión temporalmente aplicable, DL 133/2026 y texto anotado/concordado.
+- DL 88/2024 en su versión temporalmente aplicable, DL 133/2026 y texto anotado/confrontado.
 - Resolución INAENE 2/2026.
 - Decreto 108/2024 del Consejo de Ministros.
 - Resolución BCC 98/2026.
