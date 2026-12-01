@@ -251,3 +251,23 @@ La ampliación solo se autorizará después de:
 Este documento no fija lenguaje, framework, base de datos, proveedor de IA, alojamiento ni infraestructura. Esas decisiones se tomarán después de cerrar el corpus piloto y precisar los requisitos técnicos derivados de la prueba.
 
 Tampoco certifica que las normas preliminarmente inventariadas estén vigentes. La vigencia se determinará instrumento por instrumento mediante el procedimiento de verificación jurídica.
+
+
+## 14. Modo asesor jurídico personalizado
+
+El prototipo incluirá una experiencia denominada **Asesor jurídico para crear mi Mipyme**, para acompañar al usuario desde la evaluación inicial de su idea hasta la constitución y los primeros trámites de funcionamiento.
+
+Esta función utilizará el mismo corpus y los mismos controles de verificación, búsqueda, razonamiento y citas del prototipo. Mantendrá un expediente de trabajo con hechos confirmados, datos pendientes, documentos y etapa del proceso, siempre distinguiendo información aportada por el usuario de hipótesis.
+
+El asesor:
+- preguntará gradualmente por la actividad, territorio, participantes y estado del trámite;
+- comprobará las restricciones y condiciones aplicables;
+- generará un plan por etapas con tareas, responsables, documentos y fundamentos;
+- diferenciará obligaciones legales de recomendaciones prácticas;
+- ayudará a revisar borradores y comunicaciones administrativas;
+- identificará plazos solo cuando estén sustentados en normas verificadas;
+- advertirá cuándo la cuestión requiere confirmación de la autoridad o revisión de un profesional del Derecho.
+
+Core será un sistema de orientación jurídica asistida por IA, no un abogado habilitado ni representante legal. No garantizará la aprobación de la Mipyme ni presentará trámites en nombre del usuario.
+
+La especificación completa está en [Asesor jurídico digital para la creación de una Mipyme privada en Cuba](../funcionalidades/asesor-juridico-creacion-mipyme-privada.md).
