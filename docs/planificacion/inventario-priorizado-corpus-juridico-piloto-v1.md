@@ -48,6 +48,8 @@ Core debe poder:
 - determinar qué versión normativa corresponde a una fecha;
 - advertir conflictos, lagunas o transiciones sin inventar una solución.
 
+- **Decreto 160/2026 (GOC-2026-412-O62):** actividades no autorizadas o condicionadas; incorporarlo como P0 para el filtro de actividad y cotejar cuerpo y Anexo Único. Identificación secundaria pendiente de fuente primaria.
+
 ## 4. Núcleo P1 — formalización e inicio de la personalidad jurídica
 
 | Área | Instrumentos que deben identificarse | Por qué son necesarios | Regla de incorporación |
