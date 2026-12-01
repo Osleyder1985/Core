@@ -24,6 +24,7 @@ El primer expediente incorporado se centra en las Mipymes privadas en Cuba:
 ## Funcionalidades
 
 - [Asesor jurídico digital para la creación de una Mipyme privada en Cuba](docs/funcionalidades/asesor-juridico-creacion-mipyme-privada.md)
+- [Itinerario jurídico-operativo para constituir una Mipyme privada v1 — diseño preliminar](docs/funcionalidades/itinerario-constitucion-mipyme-privada-v1.md)
 
 ## Planificación del prototipo
 
