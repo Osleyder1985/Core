@@ -46,6 +46,115 @@ El artículo 2 del DL 133/2026 enumera los siguientes artículos del DL 88/2024 
 
 **Nota metodológica:** la clasificación temática reproduce el capítulo o sección que el propio DL 133 identifica. Cuando no se ha comprobado el contenido literal de la nueva redacción, se indica expresamente “pendiente de cotejo”; no se completa por inferencia.
 
+
+## 2.1 Primera comparación sustantiva: artículos 3, 4, 7, 9 y 12
+
+**Base documental de esta comparación:** texto original del DL 88 en la reproducción íntegra de G.O. 78 Ordinaria/2024 y texto del DL 133 en la reproducción íntegra de G.O. 71 Ordinaria/2026. El texto anotado y confrontado de G.O. 12 Edición Especial/2026 se utilizó como control cruzado de la versión resultante. Sigue pendiente el cotejo de los archivos descargados directamente del portal oficial de la Gaceta.
+
+### Artículo 3 — Definición y ámbito subjetivo
+
+**Texto original (2024):**
+- Definía las mipymes como unidades económicas con personalidad jurídica, número limitado de personas ocupadas y características propias, cuyo objeto fundamental era producir bienes y prestar servicios.
+- Reconocía propiedad estatal, privada, mixta y de organizaciones políticas, de masas y sociales.
+
+**Nueva redacción (DL 133/2026):**
+- Mantiene personalidad jurídica, producción de bienes y prestación de servicios, pero elimina de la definición la expresión “número limitado de personas ocupadas y características propias”.
+- Amplía la denominación para incluir a las empresas privadas con más de cien trabajadores.
+- Mantiene las formas de propiedad enumeradas.
+
+**Efecto identificable:** la definición deja de describir a todas las entidades reguladas como unidades con un número limitado de personas ocupadas y el régimen incorpora expresamente a empresas privadas que superan cien trabajadores. Debe leerse conjuntamente con el nuevo artículo 4.
+
+### Artículo 4 — Clasificación por personas ocupadas
+
+**Texto original (2024):**
+- Micro: 1 a 10 personas.
+- Pequeña: 11 a 35 personas.
+- Mediana: 36 a 100 personas.
+- El indicador incluye a los socios.
+
+**Nueva redacción (DL 133/2026):**
+- Conserva los tres rangos y la inclusión de socios.
+- Añade una categoría expresa: empresas privadas con más de cien (100) personas ocupadas.
+
+**Efecto identificable:** el umbral de más de cien trabajadores no es una cuarta categoría de Mipyme en sentido estricto, sino una categoría adicional que queda comprendida en la denominación y el ámbito del DL 88 modificado. Core debe conservar la clasificación exacta y no etiquetar a estas empresas como micro, pequeñas o medianas.
+
+### Artículo 7 — Obligaciones de la empresa
+
+**Texto original (2024):**
+- Registrar todas las operaciones en la cuenta bancaria corriente.
+- Comercializar bienes y servicios en moneda nacional, salvo excepciones legales.
+- Cumplir las reglas de uso racional de energía y utilización de fuentes renovables.
+- Implementar control interno basado en documentos constitutivos y cumplimiento normativo.
+- Rendir información estadística.
+- Mantener actualizadas las circunstancias inscribibles en el Registro Mercantil.
+
+**Nueva redacción (DL 133/2026):**
+- Extiende expresamente las obligaciones a las empresas privadas con más de cien trabajadores.
+- Habla de registrar las operaciones en “sus cuentas bancarias corrientes”.
+- Mantiene la comercialización en pesos cubanos, con excepciones legales.
+- Reformula la obligación energética como uso racional de energía y sostenimiento energético renovable.
+- Mantiene el control interno, la información estadística y la actualización registral.
+- Incorpora expresamente el cumplimiento de la legislación especial sobre comercio electrónico.
+- Añade un apartado específico para actividades inmobiliarias: responsabilidad por lo que ocurre en el inmueble; registro de arrendatarios y acompañantes con datos de identidad y custodia por cinco años incluso tras cancelar la autorización; comunicación al órgano competente del MININT en los supuestos de arrendamiento a residentes en el exterior; y designación de representación en caso de salida del país del titular, según la legislación específica.
+
+**Efecto identificable:** se amplía el listado general y se incorporan obligaciones especiales para la actividad inmobiliaria. Estas obligaciones especiales no deben mostrarse a toda empresa: el motor debe activarlas solo cuando la actividad y el supuesto descrito sean aplicables. La expresión “sostenimiento energético renovable” debe conservarse literalmente al indexar, sin normalizarla como si fuera idéntica a la redacción de 2024.
+
+### Artículo 9 — Facultades derivadas de la autonomía
+
+**Texto original (2024):**
+- Exportar e importar conforme al objeto social y la legislación vigente.
+- Gestionar y administrar el patrimonio.
+- Definir productos y servicios, proveedores, clientes, destinos e inserción en mercados.
+- Operar cuentas bancarias.
+- Fijar precios conforme a reglas del MFP, con excepción de precios centralizados.
+- Definir estructura y plantilla dentro del máximo establecido.
+- Determinar ingresos de trabajadores respetando el mínimo salarial.
+- Realizar inversiones conforme a la ley.
+- Crear establecimientos sin personalidad jurídica dentro o fuera de la provincia.
+- Ejercer otras facultades derivadas de la condición de empresa.
+
+**Nueva redacción (DL 133/2026):**
+- Reordena las facultades y coloca primero la gestión patrimonial, definición de productos y servicios, operación bancaria, precios, estructura y plantilla e ingresos laborales.
+- Incluye exportar e importar directamente, previa autorización del Ministerio del Comercio Exterior y la Inversión Extranjera.
+- Expresa la facultad de asociarse con capital extranjero para cumplir el objeto social, de acuerdo con la legislación vigente.
+- Mantiene la creación de establecimientos sin personalidad jurídica.
+- Añade la inscripción en el Registro Central de la Propiedad Inmobiliaria del derecho real de usufructo o superficie, según proceda.
+- Mantiene la cláusula de otras facultades o derechos derivados de la condición de empresa, conforme al ordenamiento vigente.
+
+**Efecto identificable:** se explicita la autorización previa para exportación e importación directa, se incorpora la asociación con capital extranjero y se añade la inscripción de derechos reales de usufructo o superficie. La autonomía no elimina las autorizaciones ni las condiciones establecidas en legislación especial. La referencia anterior a un “máximo establecido” de plantilla no aparece con esa misma formulación en el nuevo inciso e), que remite a “lo establecido”; no debe interpretarse aisladamente como eliminación de cualquier límite que pueda derivarse de otras normas.
+
+### Artículo 12 — Relaciones laborales y sindicales
+
+**Texto original (2024):**
+- Establecía que las relaciones laborales y de seguridad social se regían por la legislación vigente.
+- Enumeraba obligaciones específicas: contrato escrito con contenido mínimo; pago de salario respetando mínimos; retención y abono de vacaciones; prestaciones monetarias de seguridad social; certificación anual de salario y tiempo de servicio; presentación a peritaje médico laboral cuando procediera; retenciones de contribuciones e impuestos; condiciones seguras y saludables; protección de derechos laborales y sociales; y entorno de no tolerancia a discriminación, violencia y acoso, especialmente hacia las mujeres.
+- El apartado 3 establecía promover y facilitar la participación de los trabajadores en organizaciones sindicales.
+
+**Nueva redacción (DL 133/2026):**
+- Mantiene que las relaciones laborales se rigen por la legislación laboral y de seguridad social vigente.
+- Reduce el artículo a dos apartados: regla general de remisión a la legislación laboral y de seguridad social, y deber de facilitar la participación de los trabajadores en organizaciones sindicales.
+- No reproduce en el artículo 12 la enumeración detallada de obligaciones del texto de 2024.
+
+**Efecto identificable y cautela:** desaparece del texto de este artículo la lista específica que contenía la versión original, pero ello no permite concluir que esas obligaciones laborales hayan quedado derogadas. La nueva redacción remite expresamente a la legislación laboral y de seguridad social vigente. Core debe localizar cada obligación en sus normas laborales, tributarias y de seguridad social actuales antes de responder que se mantiene, modifica o deroga. No debe reutilizar automáticamente el listado antiguo como si siguiera siendo el texto del artículo 12.
+
+## 2.2 Tabla de cambios resumidos de la primera tanda
+
+| Artículo | Cambio principal | Tipo de cambio | Relación normativa prioritaria |
+|---|---|---|---|
+| 3 | Elimina la referencia a número limitado y características propias; amplía el universo de entidades comprendidas | Definición y ámbito subjetivo | DL 133/2026, art. 1 y art. 4 modificado |
+| 4 | Añade categoría de empresas privadas con más de 100 personas ocupadas | Clasificación | DL 133/2026, art. 1 y art. 3 modificado |
+| 7 | Amplía obligaciones generales e incorpora comercio electrónico y obligaciones inmobiliarias especiales | Obligaciones de funcionamiento | Normas bancarias, comercio electrónico, energía y regulación inmobiliaria |
+| 9 | Explicita autorización para comercio exterior; añade capital extranjero y derechos reales de usufructo/superficie | Facultades empresariales condicionadas | Legislación de comercio exterior, inversión extranjera y propiedad inmobiliaria |
+| 12 | Sustituye el catálogo laboral detallado por remisión a legislación laboral y de seguridad social y participación sindical | Remisión normativa | Código de Trabajo, seguridad social y normas complementarias |
+
+## 2.3 Límites de esta primera comparación
+
+- La comparación se basa en reproducciones digitales de las ediciones oficiales y no constituye todavía autenticación del archivo primario.
+- No se ha realizado una opinión jurídica sobre el alcance de cada remisión normativa.
+- En particular, la nueva redacción del artículo 12 exige un trabajo separado de reconstrucción de obligaciones laborales a partir de sus fuentes actuales.
+- La fecha de aplicación temporal debe determinarse con las disposiciones finales y transitorias del DL 133 y no solo con la fecha de publicación.
+- Los artículos 16, 17, 18, 19, 21, 22 y 24 se abordarán en la siguiente tanda, por ser los directamente vinculados con la constitución y el objeto social.
+
 ## 3. Modificaciones generales que no deben perderse
 
 El artículo 1 del DL 133/2026:
