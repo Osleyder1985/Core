@@ -85,3 +85,13 @@ Paquete de plantillas de trabajo para que el Asesor Jurídico prepare y controle
 ## Pruebas y validación
 
 - [Protocolo de pruebas jurídicas y funcionales de Core v1](docs/pruebas/protocolo-pruebas-juridicas-funcionales-core-v1.md) — casos de prueba, severidad, métricas, puertas de liberación y validación integral.
+
+
+## Archivo de Gacetas Oficiales
+
+Se incorporó un conjunto inicial de cuatro PDF de Gacetas, trasladados sin modificación desde el repositorio [Mipyme](https://github.com/Osleyder1985/Mipyme), junto con un registro de procedencia y controles pendientes:
+
+- [Archivo de Gacetas y registro de procedencia](knowledge_base/legislacion/cuba/mipymes_privadas/gacetas/README.md)
+- G.O. 78 Ordinaria/2024, G.O. 12 Edición Especial/2026, G.O. 62 Ordinaria/2026 y G.O. 71 Ordinaria/2026.
+
+**Nota:** la transferencia preserva los mismos Git blob SHA-1 de los archivos de origen, pero no sustituye la autenticación institucional, el cálculo SHA-256 ni el cotejo jurídico de cada edición.

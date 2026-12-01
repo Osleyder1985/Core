@@ -196,3 +196,21 @@ El Decreto 160/2026 se mantiene como P0 para el filtro de actividad y el DL 88 c
 ### 8.4 Próxima acción
 
 La búsqueda en esta ronda no ha permitido avanzar a ORIGINAL_OFICIAL_OBTENIDO para G.O. 12 o G.O. 62. Se debe intentar la obtención por un canal institucional alternativo (índice/archivo de Gaceta, enlace difundido por organismo emisor o solicitud institucional), sin convertir enlaces de terceros en “fuente oficial”. Mientras tanto, se puede preparar el esquema de datos y los casos de prueba sobre las copias secundarias, marcándolos expresamente como provisionales.
+
+
+## 9. Incorporación de copias PDF desde el repositorio Mipyme
+
+El 30 de noviembre de 2026 se localizó en el repositorio público https://github.com/Osleyder1985/Mipyme, carpeta `02_Legislacion_Cubana/Gacetas/`, un conjunto de cuatro archivos PDF correspondientes a las Gacetas 78/2024, 12 Especial/2026, 62/2026 y 71/2026. Se transfirieron a Core sin conversión ni edición, bajo `knowledge_base/legislacion/cuba/mipymes_privadas/gacetas/`.
+
+**Control de identidad de transferencia:** para los cuatro archivos, el Git blob SHA-1 del repositorio de destino coincide con el Git blob SHA-1 del repositorio de origen. Esto confirma que el contenido binario transferido es idéntico al objeto almacenado en el repositorio fuente. No constituye autenticación de la Gaceta Oficial, no es un SHA-256 calculado sobre el archivo y no demuestra que la copia de origen proceda directamente del portal institucional.
+
+| Edición | Archivo | Tamaño (bytes) | Git blob SHA-1 |
+|---|---|---:|---|
+| Gaceta Oficial No. 78 Ordinaria de 2024 | `goc-2024-o78_0.pdf` | 1,028,038 | `06cd20dd7b40900cfd506ecea44d051a09c74b6f` |
+| Gaceta Oficial No. 12 Edición Especial de 2026 | `goc-2026-es12.pdf` | 461,810 | `ab1e2ec1912ba4cfabf880c2108cb3953471f2c9` |
+| Gaceta Oficial No. 62 Ordinaria de 2026 | `goc-2026-o62.pdf` | 260,866 | `d3a7b9bed783a2ee6e8ae2161e2dc0eecc7e6216` |
+| Gaceta Oficial No. 71 Ordinaria de 2026 | `goc-2026-o71_0.pdf` | 398,346 | `224112b7e67a56798bacbc5b8e838907c3ddf189` |
+
+**Estado:** `COPIA_REPOSITORIO_TERCERO_PENDIENTE_COTEJO`. Para G.O. 71 consta además la consulta previa del PDF institucional, pero la copia recién transferida debe compararse con ese ejemplar. G.O. 12 y G.O. 62 siguen pendientes de cotejo con una copia institucional verificable.
+
+Registro detallado: [archivo de Gacetas y procedencia](../../knowledge_base/legislacion/cuba/mipymes_privadas/gacetas/README.md).
