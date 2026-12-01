@@ -30,6 +30,8 @@ El primer expediente incorporado se centra en las Mipymes privadas en Cuba:
 
 ## Planificación del prototipo
 
+- [Registro de cotejo preliminar del Lote A — G.O. 71 y G.O. 12 Especial/2026](docs/planificacion/registro-cotejo-preliminar-lote-a-gacetas-71-y-12-2026.md) — fuentes consultadas, estados de evidencia, Decreto 160/2026 e incidencia de concordancia.
+
 - [Inventario priorizado del corpus jurídico piloto v1](docs/planificacion/inventario-priorizado-corpus-juridico-piloto-v1.md) — prioridades P0–P3, instrumentos, dependencias, estados de evidencia y orden de cotejo.
 
 - [Cierre del corpus jurídico piloto v1 — selección y estado de verificación](docs/planificacion/cierre-corpus-piloto-v1.md)
