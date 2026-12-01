@@ -16,7 +16,7 @@ Se localizaron reproducciones y fichas de las siguientes publicaciones de la Gac
 | Resolución INAENE 2/2026 | G.O. 71 Ordinaria, 02-09-2026 | GOC-2026-478-O71 | Procedimiento de creación, fusión, escisión y extinción | Texto localizado en reproducción de la edición; cotejo directo oficial pendiente |
 | Resolución BCC 98/2026 | G.O. 71 Ordinaria, 02-09-2026 | GOC-2026-476-O71 | Aportaciones dinerarias para constitución | Ficha y publicación identificadas; cotejo íntegro pendiente |
 | Resolución 66/2024 del Ministerio de Educación | G.O. 78 Ordinaria, 19-08-2024 | Identificador por cotejar | Creación del INAENE | Referencia localizada en el índice de la edición; cotejo íntegro pendiente |
-| Decreto-Ley 88/2024, anotado y concordado | G.O. 12 Extraordinaria, 07-09-2026 | GOC-2026-496-ES12 | Texto actualizado, revisado y concordado tras DL 133/2026 | Texto localizado en reproducción de la edición; cotejo directo oficial y alcance jurídico pendientes |
+| Decreto-Ley 88/2024, anotado y confrontado | G.O. 12 Edición Especial, 07-09-2026 | GOC-2026-496-ES12 | Texto anotado y confrontado publicado tras DL 133/2026 | Texto localizado en reproducción de la edición; cotejo directo oficial y alcance jurídico pendientes |
 
 ## 2. Hallazgo importante sobre el Decreto-Ley 88/2024
 
@@ -25,7 +25,7 @@ No debe tratarse el texto original publicado en agosto de 2024 como si fuera por
 La secuencia documental localizada es:
 1. Decreto-Ley 88/2024, publicado en G.O. 78 Ordinaria de 19 de agosto de 2024.
 2. Decreto-Ley 133/2026, publicado en G.O. 71 Ordinaria de 2 de septiembre de 2026, que modifica numerosos artículos y la denominación del DL 88, además de establecer otras disposiciones.
-3. Texto del Decreto-Ley 88/2024 anotado y concordado, publicado en G.O. 12 Extraordinaria de 7 de septiembre de 2026, identificado como GOC-2026-496-ES12 y presentado como actualización, revisión y concordancia conforme al mandato del DL 133/2026.
+3. Texto del Decreto-Ley 88/2024 anotado y confrontado, publicado en G.O. 12 Extraordinaria de 7 de septiembre de 2026, identificado como GOC-2026-496-ES12 y publicado en cumplimiento de la disposición final sexta del DL 133/2026; debe estudiarse su alcance como texto anotado y confrontado.
 
 Core debe conservar los tres hitos y no sobrescribir el texto original. Antes de asignar efectos jurídicos al texto anotado y concordado, debe cotejar su publicación y determinar con precisión su función normativa: texto actualizado/republicado, notas de concordancia y modificaciones incorporadas. El instrumento modificativo y sus disposiciones de entrada en vigor siguen siendo referencias jurídicas esenciales.
 
