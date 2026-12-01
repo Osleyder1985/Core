@@ -53,3 +53,8 @@ Paquete de plantillas de trabajo para que el Asesor Jurídico prepare y controle
 ## Entrevista inteligente del Asesor Jurídico
 
 - [Diseño de entrevista inteligente por etapas v1](docs/funcionalidades/entrevista-inteligente-asesor-juridico-v1.md) — preguntas progresivas, estados de datos, detección de contradicciones, privacidad e integración con el expediente documental.
+
+
+## Diccionario maestro de datos
+
+- [Diccionario maestro de datos del expediente v1](docs/arquitectura/diccionario-maestro-datos-expediente-v1.md) — catálogo de campos, finalidad, clasificación, origen, verificación, validaciones y documentos dependientes.
