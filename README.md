@@ -16,3 +16,4 @@ El primer expediente incorporado se centra en las Mipymes privadas en Cuba:
 - [Modelo de almacenamiento jurídico v1 — aprobado](docs/arquitectura/modelo-almacenamiento-juridico-v1.md)
 - [Lector documental e ingesta v1 — propuesta funcional](docs/arquitectura/lector-documental-ingesta-v1.md)
 - [Mecanismo de verificación jurídica v1 — propuesta funcional](docs/arquitectura/verificacion-juridica-v1.md)
+- [Motor de búsqueda jurídica v1 — propuesta funcional](docs/arquitectura/motor-busqueda-juridica-v1.md)
