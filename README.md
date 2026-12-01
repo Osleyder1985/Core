@@ -28,3 +28,4 @@ El primer expediente incorporado se centra en las Mipymes privadas en Cuba:
 ## Planificación del prototipo
 
 - [Cierre del corpus jurídico piloto v1 — selección y estado de verificación](docs/planificacion/cierre-corpus-piloto-v1.md)
+- [Matriz de concordancias del Decreto-Ley 88/2024 v1](docs/arquitectura/matriz-concordancias-dl-88-2024-v1.md)
