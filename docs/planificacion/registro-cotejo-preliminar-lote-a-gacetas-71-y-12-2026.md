@@ -1,7 +1,7 @@
 # Registro de cotejo preliminar — Lote A (G.O. 71 y G.O. 12 Especial de 2026)
 
 **Fecha de trabajo:** 30 de noviembre de 2026.  
-**Estado:** verificación bibliográfica y contraste preliminar mediante reproducciones secundarias; no equivale a autenticación de fuente primaria.  
+**Estado:** G.O. 71 consultada directamente en PDF alojado en el dominio oficial; G.O. 12 Especial y G.O. 62 siguen localizadas mediante reproducciones secundarias. El PDF oficial de la G.O. 71 no pudo descargarse y preservarse como archivo binario en esta sesión; no se calculó SHA-256.  
 **Alcance:** publicaciones y normas del núcleo constitutivo de Core.
 
 ## 1. Fuentes consultadas y limitación
@@ -10,7 +10,7 @@ Se consultaron reproducciones digitales de las ediciones de Gaceta Oficial aloja
 
 Portal institucional que debe utilizarse para cerrar la verificación: https://www.gacetaoficial.gob.cu/
 
-En esta ronda no se obtuvo una descarga directa desde el dominio institucional ni una URL institucional autenticada para los PDF. Tampoco se descargó un archivo original al repositorio ni se calculó una huella SHA-256. Por ello, el estado máximo asignable a las copias consultadas es **LOCALIZADA_SECUNDARIA**.
+Se obtuvo acceso de lectura completo al PDF de la G.O. 71 servido por el dominio institucional, mediante el enlace publicado por el canal institucional del Banco Central de Cuba. URL oficial: https://www.gacetaoficial.gob.cu/sites/default/files/goc-2026-o71_0.pdf. El visor devolvió un PDF de 34 páginas y texto extraíble. Sin embargo, la descarga binaria para preservarlo localmente falló en esta sesión; no se calculó SHA-256 ni se verificó integridad criptográfica. Por tanto, para las normas de la G.O. 71 se registra **ORIGINAL_OFICIAL_CONSULTADO**, estado probatorio adicional de trabajo que no sustituye el estado formal ORIGINAL_OFICIAL_OBTENIDO + INTEGRIDAD_COMPROBADA del protocolo. Para G.O. 12 y G.O. 62 se mantiene LOCALIZADA_SECUNDARIA.
 
 ## 2. Gaceta Oficial No. 71 Ordinaria/2026
 
@@ -22,12 +22,16 @@ La reproducción consultada identifica:
 - Resolución MINED 30/2026, GOC-2026-477-O71, desde página impresa 2105.
 - Resolución INAENE 2/2026, GOC-2026-478-O71, desde página impresa 2111.
 
-Fuentes secundarias de consulta:
+Fuente primaria consultada:
+- PDF oficial alojado en Gaceta Oficial: https://www.gacetaoficial.gob.cu/sites/default/files/goc-2026-o71_0.pdf (34 páginas; consultado en visor web; descarga binaria no preservada).
+- Enlace difundido por el canal institucional del Banco Central de Cuba: https://t.me/s/bancocentral_1997?before=4865
+
+Fuentes secundarias de contraste:
 - vLex, edición completa y sumario: https://cuba.vlex.com/vid/diario-oficial-republica-cuba-1134294012
 - CiberCuba, ficha de la edición: https://www.cibercuba.com/s/gacetaoficial/gaceta-oficial-no-71-ordinaria-de-2026
 - Copia PDF alojada por CiberCuba: https://www.cibercuba.com/s/gacetaoficial/pdf/goc-2026-o71.pdf
 
-La copia PDF secundaria permite leer el texto de las cuatro normas. La reproducción vLex ofrece el sumario y parte del Decreto-Ley 133/2026, pero el acceso al resto del contenido aparece limitado. La lectura del PDF de CiberCuba no transforma ese archivo en original oficial.
+El PDF institucional consultado permite leer el contenido completo de la G.O. 71. El sumario oficial identifica las cuatro normas y sus identificadores GOC. Las reproducciones secundarias se utilizaron únicamente como contraste; no son necesarias para atribuir el contenido de esta edición una vez consultado el PDF institucional.
 
 ### 2.1 Decreto-Ley 133/2026 — GOC-2026-475-O71
 
@@ -43,7 +47,7 @@ La fecha de entrada en vigor se mantiene como cálculo preliminar de 9 de septie
 
 ### 2.2 Resolución BCC 98/2026 — GOC-2026-476-O71
 
-La copia secundaria permite identificar, entre otros, los siguientes elementos:
+El texto se cotejó directamente en el PDF oficial, páginas impresas 2102–2104. Se verifican los siguientes elementos:
 - aportaciones dinerarias de socios fundadores por bancos autorizados y trámite desde la plataforma;
 - apertura de oficio de cuenta de depósito a la vista, con plazo bancario de hasta cinco días hábiles desde la recepción de la solicitud;
 - especificación de denominación, datos de aspirantes a socios/representantes y montos aportados;
@@ -58,7 +62,7 @@ No se eleva a TEXTO_COTEJADO. Deben revisarse el anexo, la expresión exacta de 
 
 ### 2.3 Resolución INAENE 2/2026 — GOC-2026-478-O71
 
-La copia secundaria de la edición permite identificar el procedimiento de creación, fusión, escisión y extinción y leer sus 32 artículos. Se confirma para el diseño del itinerario que el texto regula, entre otras materias:
+El texto se cotejó directamente en el PDF oficial, páginas impresas 2111–2116. Se identifican el procedimiento de creación, fusión, escisión y extinción y sus 32 artículos. Para el diseño del itinerario se verifican, entre otras materias:
 - recepción de solicitudes por la Plataforma de Actores Económicos y Dirección de Desarrollo Municipal;
 - documentación e información de los aspirantes;
 - plazos de revisión y aprobación;
@@ -90,17 +94,17 @@ La ficha de Directorio Cubano informa 57 páginas y tres normas. La reproducció
 
 ### 3.1 Incidencia crítica: referencia discordante a la disposición final del DL 133/2026
 
-Se detectó una discordancia que debe quedar abierta:
-- En la copia del texto del DL 133/2026 publicada dentro de la reproducción de la G.O. 71, la **Disposición Final Sexta** encomienda la publicación de la versión actualizada, revisada y concordada dentro de treinta días hábiles siguientes a la entrada en vigor.
-- En la nota introductoria del DL 88 anotado y concordado reproducida en la G.O. 12 Especial, se afirma que la edición cumple el mandato dispuesto en la **Disposición Final Segunda** del DL 133/2026.
+La lectura directa del PDF oficial de la G.O. 71 confirma sin ambigüedad:
+- **Disposición Final Segunda:** atribuye acciones de control a la Fiscalía General de la República y a la Contraloría General de la República.
+- **Disposición Final Sexta:** encomienda al ministro de Justicia disponer la publicación de una versión actualizada, revisada y concordada de los DL 88, 89 y 90 dentro de treinta días hábiles siguientes a la entrada en vigor.
 
-La copia consultada del DL 133/2026 asigna a la Disposición Final Segunda una materia distinta (acciones de control de la Fiscalía General y la Contraloría). Por tanto, la referencia “Segunda” en la nota del texto concordado parece discordante con el texto reproducido del DL 133. No se corrige por inferencia ni se presume que sea un simple error tipográfico hasta cotejar ambos originales oficiales.
+En cambio, la reproducción secundaria consultada de la G.O. 12 Especial atribuye en la nota introductoria del DL 88 concordado el mandato a la **Disposición Final Segunda**. La discordancia queda confirmada entre el texto primario del DL 133 y esa reproducción secundaria de la nota. No puede afirmarse todavía que el error figure en la G.O. 12 oficial hasta consultar su PDF institucional.
 
-**Regla para Core:** registrar ambas transcripciones, vincular la incidencia y abstenerse de citar la nota introductoria como fundamento correcto del mandato hasta que la revisión oficial resuelva la discrepancia. La publicación del texto concordado puede estar relacionada materialmente con el mandato de la Disposición Final Sexta, pero esa conclusión queda pendiente de cotejo.
+**Regla para Core:** conservar esta incidencia abierta; no corregir silenciosamente ni atribuir el error a la edición oficial sin ver su original. Si el PDF oficial de la G.O. 12 confirma la palabra “Segunda”, registrar errata o discordancia editorial; si dice “Sexta”, atribuir la discrepancia a la reproducción secundaria.
 
 ## 4. Nueva norma detectada para la elegibilidad de actividades: Decreto 160/2026
 
-La Resolución MINED 30/2026, publicada en la misma G.O. 71, cita el Decreto 160/2026 como norma que regula actividades no autorizadas o condicionadas.
+La Resolución MINED 30/2026, publicada en la misma G.O. 71 (páginas impresas 2105–2111), cita el Decreto 160/2026 como norma que regula actividades no autorizadas o condicionadas.
 
 Una ficha secundaria localiza:
 - Decreto 160/2026 del Consejo de Ministros;
@@ -112,34 +116,32 @@ Fuente secundaria de localización: https://www.cibercuba.com/s/gacetaoficial/de
 
 Este instrumento debe elevarse a **P0** para el filtro inicial de actividad, porque el piloto no puede orientar sobre creación y objeto social sin identificar las actividades no autorizadas o condicionadas. La clasificación debe conservar el texto literal de cada categoría y no sustituirlo por inferencias basadas únicamente en códigos CNAE. Deben cotejarse el cuerpo, el Anexo Único, las disposiciones especiales y finales y cualquier normativa sectorial que implemente autorizaciones.
 
-La Resolución MINED 30/2026 queda en P2, activada por las actividades educativas y de cuidado específicas que regula. No debe generalizarse su alcance a otras actividades educativas.
+La Resolución MINED 30/2026 queda en P2, activada por las actividades educativas y de cuidado específicas que regula. No debe generalizarse su alcance a otras actividades educativas. Su Disposición Final Primera deroga las Resoluciones MINED 15/2022 y 66/2024, lo que no resuelve la discrepancia institucional del INAENE: esta última es una norma de distinto emisor y objeto.
 
 ## 5. Estados de evidencia asignados tras esta ronda
 
 | Instrumento | Estado actual | Motivo |
 |---|---|---|
-| DL 133/2026, GOC-2026-475-O71 | LOCALIZADA_SECUNDARIA | PDF completo consultable en sitio secundario; no original oficial preservado |
-| Resolución BCC 98/2026, GOC-2026-476-O71 | LOCALIZADA_SECUNDARIA | Texto íntegro/anexo visibles en copia secundaria; no original oficial preservado |
-| Resolución INAENE 2/2026, GOC-2026-478-O71 | LOCALIZADA_SECUNDARIA | Texto íntegro visible en copia secundaria; no original oficial preservado |
-| Resolución MINED 30/2026, GOC-2026-477-O71 | LOCALIZADA_SECUNDARIA | Texto visible en copia secundaria; incorporación condicionada a caso sectorial |
+| DL 133/2026, GOC-2026-475-O71 | ORIGINAL_OFICIAL_CONSULTADO | PDF oficial de 34 páginas consultado en el dominio institucional; descarga binaria y SHA-256 pendientes |
+| Resolución BCC 98/2026, GOC-2026-476-O71 | ORIGINAL_OFICIAL_CONSULTADO | Texto y anexo consultados en PDF oficial de G.O. 71; descarga binaria y SHA-256 pendientes |
+| Resolución INAENE 2/2026, GOC-2026-478-O71 | ORIGINAL_OFICIAL_CONSULTADO | Texto íntegro consultado en PDF oficial de G.O. 71; descarga binaria y SHA-256 pendientes |
+| Resolución MINED 30/2026, GOC-2026-477-O71 | ORIGINAL_OFICIAL_CONSULTADO | Texto y anexo consultados en PDF oficial de G.O. 71; descarga binaria y SHA-256 pendientes |
 | DL 88/2024 anotado y concordado, GOC-2026-496-ES12 | LOCALIZADA_SECUNDARIA | Ficha y texto parcial accesibles; falta copia íntegra oficial y revisión de incidencia |
 | Decreto 160/2026, GOC-2026-412-O62 | LOCALIZADA_SECUNDARIA | Texto/ficha secundaria localizados; falta PDF oficial y cotejo del anexo |
 
-Ninguno se eleva a ORIGINAL_OFICIAL_OBTENIDO, INTEGRIDAD_COMPROBADA, TEXTO_COTEJADO o APROBADA_CORPUS.
+Las cuatro normas de la G.O. 71 han alcanzado el estado operativo **ORIGINAL_OFICIAL_CONSULTADO**. Aún no se elevan a ORIGINAL_OFICIAL_OBTENIDO formal, INTEGRIDAD_COMPROBADA, TEXTO_COTEJADO ni APROBADA_CORPUS porque falta preservar el binario, calcular SHA-256 y realizar revisión jurídica humana. G.O. 12 y G.O. 62 siguen en LOCALIZADA_SECUNDARIA.
 
 ## 6. Próximas acciones documentales
 
-1. Obtener manualmente desde el portal institucional las ediciones G.O. 71/2026 y G.O. 12 Especial/2026.
-2. Guardar los PDF originales sin modificación en el repositorio documental de fuentes, con fecha de obtención y URL exacta.
-3. Calcular SHA-256 local de cada archivo y registrar tamaño, páginas y metadatos.
-4. Comparar sumario, identificadores GOC, páginas impresas y continuidad con las copias secundarias consultadas.
-5. Cotejar el texto completo del DL 133/2026, BCC 98/2026 e INAENE 2/2026.
-6. Cotejar el DL 88 anotado y concordado y resolver formalmente la discordancia “Disposición Final Segunda/Sexta”.
-7. Obtener y cotejar el Decreto 160/2026, especialmente su Anexo Único.
-8. Preparar fichas de norma y revisión humana con incidencias y evidencias.
+1. Preservar el PDF oficial de G.O. 71 como archivo binario en el repositorio documental; repetir descarga por vía alternativa si fuera necesario y calcular SHA-256.
+2. Obtener directamente el PDF oficial de G.O. 12 Especial/2026 y cotejar el DL 88 concordado, incluida la nota introductoria.
+3. Obtener directamente el PDF oficial de G.O. 62 Ordinaria/2026 y cotejar el Decreto 160/2026, especialmente el Anexo Único.
+4. Cotejar el original oficial de G.O. 78/2024 para el DL 88 y la norma de creación/organización del INAENE.
+5. Preparar fichas de norma con hash, metadatos, integridad, artículos y revisión humana.
+6. Cerrar concordancias de la G.O. 71 y resolver la incidencia “Disposición Final Segunda/Sexta” solo tras cotejar la G.O. 12 oficial.
 
 ## 7. Conclusión de esta ronda
 
-El Lote A avanzó en identificación bibliográfica y lectura comparativa de reproducciones secundarias. Se detectó una norma adicional imprescindible para el filtro de actividades (Decreto 160/2026) y una discordancia de referencia normativa en la nota introductoria del DL 88 anotado y concordado.
+El Lote A avanzó de forma sustancial: el PDF institucional de la G.O. 71 fue consultado directamente y permitió comprobar el texto del DL 133/2026, la Resolución BCC 98/2026 y la Resolución INAENE 2/2026, así como la Resolución MINED 30/2026. Se confirmó que la Disposición Final Sexta del DL 133 ordena publicar el texto concordado y que la Segunda se refiere al control de Fiscalía y Contraloría.
 
-El Lote A **no está cerrado**. No se ha autenticado fuente primaria, no se han preservado originales oficiales ni calculado huellas de archivos oficiales. Core debe mantener bloqueadas las respuestas jurídicas definitivas que dependan de estos instrumentos hasta superar el protocolo de verificación.
+El Lote A **no está cerrado**: falta preservar el PDF binario de G.O. 71 y calcular su hash; obtener los PDF oficiales de G.O. 12 Especial y G.O. 62; cotejar el DL 88 concordado y el Decreto 160/2026; y completar revisión humana. Core no debe etiquetar estas normas como TEXTO_COTEJADO o APROBADA_CORPUS hasta superar esos controles.
