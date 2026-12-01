@@ -8,3 +8,10 @@ El primer expediente incorporado se centra en las Mipymes privadas en Cuba:
 - [Inventario normativo preliminar de Mipymes privadas](knowledge_base/legislacion/cuba/mipymes_privadas/inventario-normativo-preliminar.md)
 
 **Advertencia:** estos documentos son una base de investigación en proceso. No constituyen certificación de vigencia ni sustituyen el cotejo con la Gaceta Oficial. Cada regla jurídica debe conservar su fuente, artículo, estado de verificación y fecha de comprobación.
+
+
+## Arquitectura del sistema
+
+- [Motor de conocimiento jurídico](docs/arquitectura/motor-conocimiento-juridico.md)
+- [Modelo de almacenamiento jurídico v1 — aprobado](docs/arquitectura/modelo-almacenamiento-juridico-v1.md)
+- [Lector documental e ingesta v1 — propuesta funcional](docs/arquitectura/lector-documental-ingesta-v1.md)
