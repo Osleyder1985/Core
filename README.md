@@ -1,1 +1,10 @@
 # Core
+
+## Base de conocimiento jurídica
+
+El primer expediente incorporado se centra en las Mipymes privadas en Cuba:
+
+- [Expediente preliminar de la Resolución INAENE 2/2026](knowledge_base/legislacion/cuba/mipymes_privadas/resolucion-inaene-2-2026.md)
+- [Inventario normativo preliminar de Mipymes privadas](knowledge_base/legislacion/cuba/mipymes_privadas/inventario-normativo-preliminar.md)
+
+**Advertencia:** estos documentos son una base de investigación en proceso. No constituyen certificación de vigencia ni sustituyen el cotejo con la Gaceta Oficial. Cada regla jurídica debe conservar su fuente, artículo, estado de verificación y fecha de comprobación.
