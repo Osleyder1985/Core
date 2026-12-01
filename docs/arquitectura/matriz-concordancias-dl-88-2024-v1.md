@@ -439,7 +439,7 @@ No se debe sobrescribir la versión original con el texto consolidado. Cada art�
 - Registrar para cada artículo el texto anterior, texto nuevo, naturaleza del cambio y efecto.
 - Cotejar los artículos 16 a 24 con la Resolución INAENE 2/2026 y la Resolución BCC 98/2026.
 - Cotejar el artículo 17 con el Decreto 160/2026 y las normas sectoriales aplicables.
-- Determinar la fecha exacta de entrada en vigor y el tratamiento de procedimientos iniciados antes de esa fecha.
+- Confirmar mediante cotejo oficial la fecha de entrada en vigor y obtener criterio jurídico sobre el tratamiento de procedimientos iniciados antes de esa fecha; véase la sección 2.13.
 - Someter la matriz completa a revisión jurídica humana antes de marcarla como aprobada.
 
 ## 8. Fuentes secundarias utilizadas para localización
@@ -625,3 +625,89 @@ Se considera verificada únicamente la identificación bibliográfica de las pub
 
 El artículo 2 del DL 133/2026 enumera **21 artículos** del DL 88/2024 modificados expresamente, no 20. El recuento se verifica así: 3, 4, 7, 9 y 12 (5); 16, 17, 18, 19, 21, 22 y 24 (7; acumulado 12); 33 y 34 (2; acumulado 14); 50 (1; acumulado 15); 54, 55 y 57 (3; acumulado 18); 83 y 88 (2; acumulado 20); y 100 (1; acumulado 21). Se corrigen las referencias aritméticas anteriores en esta matriz. La enumeración del propio artículo 2 es el control definitivo.
 
+
+
+## 2.13 Entrada en vigor y aplicación temporal del DL 133/2026
+
+### 2.13.1 Publicación y regla de entrada en vigor
+
+- El DL 133/2026 se publicó en la Gaceta Oficial No. 71, Edición Ordinaria, de **2 de septiembre de 2026**, con identificador **GOC-2026-475-O71**.
+- Su Disposición Final Séptima establece: «El presente Decreto-Ley entra en vigor a los siete días posteriores a su publicación en la Gaceta Oficial de la República de Cuba».
+- La expresión no dice «días hábiles». Para el cómputo preliminar se toma como referencia el día siguiente a la publicación: 3 de septiembre como primer día y 9 de septiembre de 2026 como séptimo día posterior.
+
+**Conclusión temporal de trabajo:** la fecha de entrada en vigor que debe manejar provisionalmente Core es **9 de septiembre de 2026**. Esta fecha se obtiene por cómputo de días naturales, excluyendo el día de publicación. Antes de convertirla en dato jurídico certificado debe cotejarse el ejemplar oficial y confirmarse el criterio de cómputo aplicable. No sustituir la regla literal por una fecha sin conservar el fundamento y método del cálculo.
+
+### 2.13.2 Disposiciones finales y ausencia de un régimen transitorio expreso
+
+El DL 133/2026 contiene siete disposiciones finales. Para el régimen del DL 88 interesan especialmente:
+
+1. **Primera:** encomienda al INAENE emitir las disposiciones normativas necesarias para adecuar los procedimientos de creación, fusión y extinción y la gestión de la plataforma.
+2. **Quinta:** deroga, entre otras disposiciones, la Disposición Final Primera del DL 88/2024 y la Resolución 148, de 7 de agosto de 2024, del ministro de Economía y Planificación, además de las disposiciones que se opongan al DL 133.
+3. **Sexta:** encarga al ministro de Justicia disponer, dentro de los treinta días hábiles siguientes a la entrada en vigor, la publicación de una versión actualizada, revisada y concordada de los DL 88, 89 y 90.
+4. **Séptima:** establece la entrada en vigor a los siete días posteriores a la publicación.
+
+En el texto localizado no aparece una disposición transitoria específica que regule de manera expresa los expedientes de creación, modificación, fusión o extinción iniciados antes de la entrada en vigor. La Disposición Final Primera es una habilitación para adecuar normas y plataforma; no debe interpretarse por sí sola como una regla que resuelva el destino de cada expediente pendiente.
+
+### 2.13.3 La edición anotada y concordada no adelanta por sí misma la vigencia
+
+La Gaceta Oficial No. 12, Edición Especial, de 7 de septiembre de 2026, identificador GOC-2026-496-ES12, publicó el DL 88 anotado y concordado en cumplimiento de la Disposición Final Sexta del DL 133.
+
+La publicación de esa versión consolidada ocurrió antes de la fecha de entrada en vigor que resulta del cómputo preliminar de la Disposición Final Séptima. Por tanto:
+
+- La versión anotada y concordada es una herramienta de consulta y concordancia.
+- No debe tratarse como un nuevo instrumento modificativo autónomo ni como una disposición que cambie la fecha de vigencia del DL 133.
+- La fuente de cada cambio dispositivo sigue siendo el artículo correspondiente del DL 133.
+- Core debe conservar el texto original, el instrumento modificativo y la versión anotada/concordada como objetos distintos y relacionados.
+
+### 2.13.4 Regla de aplicación temporal para Core
+
+El motor debe determinar primero la fecha jurídicamente relevante del hecho o acto consultado y después seleccionar la versión normativa. No basta con la fecha en que el usuario formula la pregunta.
+
+Como regla de trabajo:
+
+- **Hechos y actos anteriores al 9 de septiembre de 2026:** consultar el texto del DL 88 vigente antes de la entrada en vigor del DL 133, sin perjuicio de otras normas que pudieran resultar aplicables.
+- **Hechos y actos producidos desde el 9 de septiembre de 2026:** consultar el DL 88 con las modificaciones del DL 133, sujeto a la confirmación definitiva del cómputo.
+- **Relaciones jurídicas constituidas antes y cuyos efectos continúan después:** no aplicar automáticamente todo el texto anterior ni todo el nuevo. Identificar el tipo de relación, el momento de constitución, el efecto concreto que se examina, la naturaleza de la norma y cualquier regla especial de derecho transitorio.
+- **Procedimientos administrativos iniciados antes y no concluidos:** marcar como cuestión temporal pendiente cuando no exista una regla transitoria expresa localizada. Identificar fecha de solicitud, fase alcanzada, actos ya dictados, derechos o expectativas alegados y norma procedimental vigente en cada hito. No afirmar que todo el procedimiento se rige necesariamente por la norma anterior o por la nueva.
+- **Actos posteriores que modifican una relación previa:** analizar el acto nuevo por separado; no asumir que la fecha de constitución de la empresa determina por sí sola la ley aplicable a todas sus actuaciones futuras.
+
+El artículo 7 del Código Civil recoge la regla de que las leyes civiles no tienen efecto retroactivo salvo disposición contraria por razones de interés social o utilidad pública. Esta disposición puede ser relevante para relaciones de naturaleza civil, pero Core no debe extenderla mecánicamente a todo aspecto administrativo, societario, tributario, laboral o sancionador sin comprobar la naturaleza de la cuestión y las reglas especiales aplicables. La versión consultada del Código Civil es una reproducción secundaria y requiere cotejo de vigencia y modificaciones posteriores antes de incorporarla como fundamento definitivo.
+
+### 2.13.5 Escenarios de prueba temporal
+
+| Escenario | Datos que debe pedir/identificar Core | Comportamiento esperado |
+|---|---|---|
+| Solicitud de creación presentada el 7-09-2026 y pendiente el 9-09-2026 | Fecha de presentación, estado del expediente, requerimientos y actos administrativos dictados | Detectar cambio de régimen durante la tramitación; no resolver sin regla transitoria o criterio oficial |
+| Solicitud presentada el 10-09-2026 | Fecha de presentación y tipo de trámite | Aplicar como referencia el DL 88 modificado, además de la Resolución INAENE 2/2026 y demás normas vigentes |
+| Sociedad constituida antes del 9-09-2026 que adopta una decisión societaria el 15-09-2026 | Fecha de constitución y fecha/tipo de decisión | Distinguir constitución ya perfeccionada de acto societario posterior; analizar la norma vigente para este último |
+| Consulta sobre elegibilidad de socio en agosto de 2026 | Fecha de la solicitud/acto y condición personal en esa fecha | Consultar el artículo 54 anterior, no proyectar retrospectivamente la nueva regla sobre residencia |
+| Consulta sobre elegibilidad de socio en octubre de 2026 | Fecha de la solicitud/acto y condición personal | Consultar artículos 54 y 55 modificados, sin omitir incompatibilidades |
+| Versión consolidada publicada el 7-09-2026 | Fecha de publicación de la edición y fecha de vigencia del DL 133 | No confundir publicación anticipada de texto concordado con entrada en vigor de la modificación |
+
+### 2.13.6 Datos temporales que deben almacenarse
+
+Para cada instrumento y versión normativa, Core debe conservar al menos:
+
+- fecha de emisión;
+- fecha de publicación oficial;
+- identificador GOC y tipo/número de edición;
+- texto literal de la cláusula de entrada en vigor;
+- unidad de cómputo (días naturales/hábiles), si la norma la expresa;
+- método de cómputo aplicado y su fundamento;
+- fecha calculada de entrada en vigor;
+- nivel de verificación y fuente utilizada;
+- disposiciones derogatorias, modificativas y transitorias;
+- fecha de inicio y fin de vigencia, cuando puedan determinarse;
+- eventos y expedientes cuya aplicación temporal se haya evaluado;
+- incertidumbres, interpretaciones pendientes y revisión humana.
+
+**Regla de abstención:** si la fecha del hecho es desconocida, si el cómputo no está validado, si el expediente atraviesa el cambio normativo o si existe conflicto entre reglas temporales, Core debe exponer la incertidumbre y solicitar el dato faltante o remitir el caso a revisión jurídica. No debe escoger silenciosamente una versión.
+
+### 2.13.7 Pendientes de verificación
+
+1. Descargar y cotejar directamente del portal institucional el DL 133/2026 y la G.O. 71.
+2. Confirmar el criterio de cómputo de «siete días posteriores» y certificar la fecha del 9 de septiembre de 2026.
+3. Localizar las disposiciones del INAENE dictadas para adecuar los procedimientos y la plataforma, y determinar su fecha de vigencia.
+4. Verificar si existen instrucciones, circulares o criterios oficiales sobre expedientes en curso al entrar en vigor el DL 133.
+5. Cotejar el artículo 7 del Código Civil en su versión vigente y estudiar su ámbito antes de utilizarlo para resolver conflictos temporales del régimen societario.
+6. Confirmar el alcance exacto de la derogación de la Resolución 148/2024 y de la Disposición Final Primera del DL 88, sin extender la derogación a otras disposiciones no mencionadas.
