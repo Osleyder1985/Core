@@ -72,6 +72,10 @@ Paquete de plantillas de trabajo para que el Asesor Jurídico prepare y controle
 - [Sistema de plazos, tareas y alertas jurídicas v1](docs/arquitectura/sistema-plazos-tareas-alertas-juridicas-v1.md) — diseño de eventos iniciales, cómputo, tareas, dependencias, alertas y auditoría.
 
 
+## Planificación de construcción
+
+- [Plan maestro de construcción de Core v1](docs/planificacion/plan-maestro-construccion-core-v1.md) — fases, prioridades, dependencias, entregables y criterios de aceptación.
+
 ## Pruebas y validación
 
 - [Protocolo de pruebas jurídicas y funcionales de Core v1](docs/pruebas/protocolo-pruebas-juridicas-funcionales-core-v1.md) — casos de prueba, severidad, métricas, puertas de liberación y validación integral.
