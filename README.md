@@ -48,3 +48,8 @@ Paquete de plantillas de trabajo para que el Asesor Jurídico prepare y controle
 ## Generador documental jurídico
 
 - [Diseño funcional del generador documental jurídico v1](docs/arquitectura/generador-documental-juridico-v1.md) — reglas de selección, recopilación de datos, generación, validación, abstención, trazabilidad y pruebas.
+
+
+## Entrevista inteligente del Asesor Jurídico
+
+- [Diseño de entrevista inteligente por etapas v1](docs/funcionalidades/entrevista-inteligente-asesor-juridico-v1.md) — preguntas progresivas, estados de datos, detección de contradicciones, privacidad e integración con el expediente documental.
