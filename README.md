@@ -12,6 +12,8 @@ El primer expediente incorporado se centra en las Mipymes privadas en Cuba:
 
 ## Arquitectura del sistema
 
+- [Arquitectura maestra e integración de Core v1](docs/arquitectura/arquitectura-maestra-integracion-core-v1.md) — responsabilidades, flujos, contratos de información, dependencias y puertas de calidad.
+
 - [Motor de conocimiento jurídico](docs/arquitectura/motor-conocimiento-juridico.md)
 - [Modelo de almacenamiento jurídico v1 — aprobado](docs/arquitectura/modelo-almacenamiento-juridico-v1.md)
 - [Lector documental e ingesta v1 — propuesta funcional](docs/arquitectura/lector-documental-ingesta-v1.md)
