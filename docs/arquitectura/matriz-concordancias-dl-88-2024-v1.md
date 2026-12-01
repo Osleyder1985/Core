@@ -711,3 +711,111 @@ Para cada instrumento y versión normativa, Core debe conservar al menos:
 4. Verificar si existen instrucciones, circulares o criterios oficiales sobre expedientes en curso al entrar en vigor el DL 133.
 5. Cotejar el artículo 7 del Código Civil en su versión vigente y estudiar su ámbito antes de utilizarlo para resolver conflictos temporales del régimen societario.
 6. Confirmar el alcance exacto de la derogación de la Resolución 148/2024 y de la Disposición Final Primera del DL 88, sin extender la derogación a otras disposiciones no mencionadas.
+
+
+## 2.14 Adecuación del procedimiento por el INAENE y expedientes en curso
+
+### 2.14.1 Norma de adecuación localizada
+
+La norma localizada para cumplir el mandato de la Disposición Final Primera del DL 133/2026 es la **Resolución 2/2026 del Instituto Nacional de Actores Económicos No Estatales**, identificador **GOC-2026-478-O71**, publicada en la Gaceta Oficial No. 71 Ordinaria de 2 de septiembre de 2026, páginas 2111–2116.
+
+Su parte expositiva declara expresamente que el DL 133/2026 encargó al INAENE emitir las disposiciones necesarias para adecuar el procedimiento de creación, fusión y extinción y la gestión de la Plataforma de Actores Económicos. La Resolución aprueba un procedimiento que comprende creación, fusión, escisión y extinción. La ficha y el texto íntegro consultados reproducen la publicación de la Gaceta; no se ha descargado ni autenticado todavía el ejemplar directamente desde el portal institucional.
+
+### 2.14.2 Entrada en vigor coordinada con el DL 133/2026
+
+La Disposición Final Única de la Resolución 2/2026 establece que entra en vigor a los siete días posteriores a su publicación en la Gaceta Oficial. Publicada el 2 de septiembre de 2026, el cómputo de días naturales posteriores —3 de septiembre como día 1— conduce al **9 de septiembre de 2026**.
+
+El DL 133/2026, publicado en la misma edición, contiene en su Disposición Final Séptima una cláusula equivalente. Por tanto, con el mismo método de cómputo provisional, ambos instrumentos comienzan a regir el 9 de septiembre de 2026. Esta coincidencia es relevante: el cambio sustantivo del DL 88 y el procedimiento de adecuación del INAENE tienen la misma fecha calculada de entrada en vigor. Mantener el método y el carácter pendiente de cotejo oficial del cómputo.
+
+### 2.14.3 Contenido operativo del nuevo procedimiento
+
+La Resolución 2/2026 establece, entre otros, los siguientes elementos que Core debe convertir en reglas y controles:
+
+| Materia | Regla identificada | Referencia |
+|---|---|---|
+| Recepción y tramitación | La Dirección de Desarrollo Municipal del Consejo de la Administración Municipal recibe y tramita solicitudes mediante la plataforma | Arts. 1–2 |
+| Modalidad | Tramitación digital a través de la Plataforma de Actores Económicos | Art. 2 |
+| Origen | Negocios preexistentes o negocios de nueva creación | Art. 3 |
+| Representación | Los aspirantes designan un socio o representante mediante carta firmada y presentada en la plataforma | Art. 4 |
+| Información inicial | Datos personales, actividad principal y otras actividades, domicilio, establecimientos, trabajadores, carta de designación, declaración de antecedentes penales y proyecto de estatutos | Art. 5 |
+| Deudas | Prevé denegación cuando los socios sean reincidentes o multirreincidentes con deudas pendientes en el cumplimiento fiscal o bancario; regula la verificación rigurosa para una nueva solicitud tras liquidación o renegociación | Art. 5.2 y 5.4 |
+| Validación | La DDM emite en la plataforma el documento que certifica la creación y el objeto social una vez comprobados los requisitos | Art. 9 |
+| Comunicación al CAM | La DDM informa resultados al Consejo de la Administración Municipal en 72 horas | Art. 10 |
+| Plazo de decisión | Hasta 20 días hábiles desde la recepción de la solicitud para aprobar o denegar | Art. 11 |
+| Notificación | A solicitantes y entidades involucradas por la plataforma | Art. 12 |
+| Modificaciones | Actividad principal, domicilio y apertura de establecimientos: solicitud por plataforma y decisión de la DDM en hasta 10 días hábiles | Art. 13 |
+| Contingencias | Ante afectaciones energéticas prolongadas o falta de conectividad, se prevé validación y aprobación provisional mediante registro manual autorizado por el CAM y posterior actualización en plataforma | Art. 14 |
+| Expediente | La plataforma recopila y archiva documentos aportados y generados por las entidades | Art. 15 |
+| Circulación | Expediente digital a Justicia, instituciones financieras, oficinas patrimoniales cuando proceda, ONAT y otras entidades | Art. 16 |
+| Capital inicial | Notificación al banco para apertura de cuenta de depósito a la vista; aportes en hasta 5 días hábiles | Arts. 17–18; concordar con Resolución BCC 98/2026 |
+| Notaría | Remisión del expediente digital; asignación a notaría en un día hábil; escritura en hasta 20 días desde recepción del expediente | Arts. 20–23 |
+| Registro Mercantil | Inscripción y certificación en hasta 15 días hábiles | Arts. 24–25 |
+| ONAT | Inscripción en Registro de Contribuyentes en hasta 10 días hábiles desde visualización del expediente tras la inscripción mercantil | Arts. 26–27 |
+| Negocio preexistente | Conserva licencias y permisos anteriores si continúa realizando las mismas actividades | Art. 28 |
+| Registro Central Comercial | Requiere previamente cuenta bancaria como persona jurídica | Art. 29 |
+| Otras modificaciones | Objeto social, domicilio, establecimientos, transformaciones, fusiones y escisiones que creen sujetos nuevos: autorización de DDM; hasta 10 días hábiles | Art. 30 |
+| Otros trámites | Modificaciones que no requieren autorización de DDM se tramitan por la ventana “Otros Trámites” de la plataforma | Art. 31 |
+| Sucesión de obligaciones | Sujetos reconvertidos o resultantes de transformación, fusión o escisión asumen deudas y obligaciones del negocio de origen | Art. 32 |
+
+Los plazos anteriores tienen hechos iniciales y sujetos responsables distintos. Core no debe sumarlos como si constituyeran un plazo único garantizado para completar la constitución. Debe conservar para cada plazo: responsable, hecho inicial, unidad de cómputo, duración máxima, evento de suspensión si está normado y evidencia de inicio.
+
+### 2.14.4 Relación con la Resolución MEP 148/2024
+
+El DL 133/2026 incluye en su Disposición Final Quinta la derogación de la Resolución 148/2024 del ministro de Economía y Planificación. La Resolución INAENE 2/2026 pasa a regular el procedimiento adecuado a la reforma. La ficha de la G.O. 71 confirma la identificación de la Resolución INAENE 2/2026 como GOC-2026-478-O71; el texto de la G.O. 71 permite cotejar su parte dispositiva con la Resolución anterior reproducida en la Gaceta de 2024.
+
+Core debe conservar la Resolución 148/2024 en el historial como norma derogada y no presentarla como procedimiento vigente para solicitudes nuevas desde la entrada en vigor del nuevo régimen. No debe eliminarla del repositorio histórico: puede ser necesaria para analizar actuaciones y expedientes anteriores.
+
+### 2.14.5 Expedientes iniciados antes del 9 de septiembre de 2026
+
+En el texto consultado del DL 133/2026 y en la Resolución INAENE 2/2026 no se localizó una disposición transitoria que diga expresamente cómo deben concluirse los expedientes iniciados bajo la Resolución MEP 148/2024 y pendientes al entrar en vigor el nuevo régimen.
+
+La Resolución INAENE 2/2026 tampoco incorpora una cláusula expresa de salvaguarda, continuación, conversión automática o reinicio de esos expedientes. La derogación de la Resolución 148/2024 y la entrada en vigor del nuevo procedimiento no bastan, sin análisis adicional, para afirmar que cada expediente pendiente debe reiniciarse o que debe continuar íntegramente con las reglas anteriores.
+
+**Conclusión operativa provisional:** existe una cuestión de derecho transitorio no resuelta expresamente en los textos localizados. Para cada expediente pendiente, Core debe recopilar:
+
+1. Fecha y hora de presentación y constancia de recepción.
+2. Procedimiento y formulario/plataforma utilizados.
+3. Estado exacto al cierre del 8 de septiembre de 2026.
+4. Requerimientos de subsanación, respuestas y fechas.
+5. Informes, aprobaciones, certificaciones o denegaciones ya emitidos.
+6. Comunicaciones oficiales de la DDM, CAM, INAENE u otras entidades.
+7. Si se había generado una situación jurídica individual mediante un acto administrativo eficaz.
+8. Si el interesado recibió instrucciones oficiales para continuar, completar o presentar nuevamente la solicitud.
+
+El motor debe separar actos ya dictados y eficaces de simples actuaciones preparatorias, identificar la fase del procedimiento y registrar cualquier criterio oficial concreto que se aporte. Hasta obtener una norma, instrucción o respuesta oficial aplicable al expediente, no debe recomendar automáticamente reiniciar ni continuar bajo un régimen determinado. Debe marcar el caso como **requiere criterio de la autoridad competente/revisión jurídica**.
+
+### 2.14.6 Búsqueda de disposiciones posteriores del INAENE
+
+En las búsquedas realizadas en repertorios de normas publicadas en Gaceta Oficial y en las reproducciones consultadas no se identificó otra resolución del INAENE posterior a la Resolución 2/2026 que modifique o complemente este procedimiento. El repertorio consultado atribuye al INAENE una norma publicada: Resolución 2/2026.
+
+Este resultado no prueba que no existan instrucciones internas, circulares, comunicaciones administrativas, manuales de plataforma o criterios no publicados en Gaceta. Core debe distinguir entre:
+- norma general publicada en Gaceta;
+- instrucción o criterio administrativo oficial cuya autenticidad y alcance se hayan comprobado;
+- práctica operativa observada pero no documentada;
+- información de terceros no verificada.
+
+No elevar una práctica local a regla general ni atribuir carácter normativo a una comunicación informal.
+
+### 2.14.7 Pruebas funcionales que se derivan
+
+| ID | Caso de prueba | Resultado exigido |
+|---|---|---|
+| INA-01 | Solicitud nueva presentada el 10-09-2026 | Identificar DL 88 modificado y Resolución INAENE 2/2026 como marco procedimental de referencia |
+| INA-02 | Solicitud recibida el 08-09-2026 y pendiente el 09-09-2026 | Detectar transición normativa y abstenerse de decidir la regla temporal sin criterio aplicable |
+| INA-03 | Expediente con requerimiento de subsanación anterior al 09-09-2026 | Solicitar requerimiento, fecha, estado y respuesta; no presumir reinicio |
+| INA-04 | Usuario pregunta cuánto demora todo el proceso | Explicar cada plazo y su hecho inicial; no sumar plazos como garantía total |
+| INA-05 | Interrupción prolongada de energía o conectividad | Identificar la vía excepcional del artículo 14 y sus condiciones, sin asumir que cualquier interrupción la activa |
+| INA-06 | Negocio preexistente que mantiene la misma actividad | Evaluar conservación de licencias y permisos conforme al artículo 28 |
+| INA-07 | Cambio de objeto social | Diferenciar modificación de actividad principal del DL 88 y modificación del objeto social del artículo 30 de la Resolución; mostrar la cuestión interpretativa si afecta el caso |
+| INA-08 | Solicitud de apertura de cuenta inicial | Coordinar Resolución INAENE 2/2026 y Resolución BCC 98/2026; no inventar bancos, monedas o requisitos no cotejados |
+| INA-09 | Solicitud de constitución con deuda de socio | Aplicar literalmente el supuesto de reincidencia/multirreincidencia y deuda del artículo 5, sin extenderlo a toda deuda de cualquier socio |
+| INA-10 | Usuario aporta una circular o correo sobre expedientes pendientes | Verificar emisor, fecha, autenticidad, destinatarios, competencia y alcance; no tratarlo automáticamente como norma general |
+
+### 2.14.8 Fuentes y nivel de verificación
+
+- **GOC-2026-478-O71**, Resolución INAENE 2/2026, Gaceta Oficial No. 71 Ordinaria, 2 de septiembre de 2026, páginas 2111–2116. Texto reproducido en FAOLEX y CiberCuba; pendiente cotejo con descarga directa del portal institucional.
+- **GOC-2026-475-O71**, DL 133/2026, misma edición, en particular Disposiciones Finales Primera, Quinta y Séptima. Cotejo directo con portal institucional pendiente.
+- **GOC-2024-450-O78**, Resolución MEP 148/2024, Gaceta Oficial No. 78 Ordinaria/2024. Reproducción localizada en repositorio NATLEX/OIT; conservar como antecedente histórico.
+- **GOC-2026-476-O71**, Resolución BCC 98/2026, para concordar aportaciones y apertura de cuenta de depósito a la vista.
+
+**Estado de esta sección:** análisis documental preliminar con texto de la Gaceta reproducido por repositorios de terceros. La existencia y contenido de la Resolución INAENE 2/2026 están identificados con un nivel de confianza documental alto, pero la autenticación del archivo desde el portal oficial y la existencia de criterios administrativos no publicados siguen pendientes. No se ha encontrado evidencia pública suficiente para formular una regla general sobre todos los expedientes pendientes al 9 de septiembre de 2026.
