@@ -74,6 +74,8 @@ Paquete de plantillas de trabajo para que el Asesor Jurídico prepare y controle
 
 ## Planificación de construcción
 
+- [Acta base de Fase 0: alcance y línea base del piloto Core v1](docs/planificacion/acta-base-fase-0-alcance-piloto-core-v1.md) — alcance incluido/excluido, documentos de referencia, decisiones pendientes y criterios de cierre.
+
 - [Plan maestro de construcción de Core v1](docs/planificacion/plan-maestro-construccion-core-v1.md) — fases, prioridades, dependencias, entregables y criterios de aceptación.
 
 ## Pruebas y validación
