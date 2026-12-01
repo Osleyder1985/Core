@@ -43,3 +43,8 @@ Paquete de plantillas de trabajo para que el Asesor Jurídico prepare y controle
 - [Cuadro de socios y aportaciones](docs/plantillas/expediente-creacion-mipyme-privada/04-cuadro-socios-aportaciones.md)
 - [Lista de comprobación de solicitud](docs/plantillas/expediente-creacion-mipyme-privada/05-lista-comprobacion-solicitud.md)
 - [Registro de seguimiento del expediente](docs/plantillas/expediente-creacion-mipyme-privada/06-registro-seguimiento-expediente.md)
+
+
+## Generador documental jurídico
+
+- [Diseño funcional del generador documental jurídico v1](docs/arquitectura/generador-documental-juridico-v1.md) — reglas de selección, recopilación de datos, generación, validación, abstención, trazabilidad y pruebas.
