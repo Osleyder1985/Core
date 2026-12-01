@@ -63,3 +63,8 @@ Paquete de plantillas de trabajo para que el Asesor Jurídico prepare y controle
 ## Cumplimiento jurídico por actividad económica
 
 - [Matriz de cumplimiento jurídico por actividad económica v1](docs/arquitectura/matriz-cumplimiento-juridico-actividad-economica-v1.md) — diseño para analizar permisos, prohibiciones, restricciones y condiciones sectoriales por actividad.
+
+
+## Plazos, tareas y alertas jurídicas
+
+- [Sistema de plazos, tareas y alertas jurídicas v1](docs/arquitectura/sistema-plazos-tareas-alertas-juridicas-v1.md) — diseño de eventos iniciales, cómputo, tareas, dependencias, alertas y auditoría.
