@@ -15,7 +15,7 @@ Se localizaron reproducciones y fichas de las siguientes publicaciones de la Gac
 | Decreto-Ley 133/2026 | G.O. 71 Ordinaria, 02-09-2026 | GOC-2026-475-O71 | Modifica DL 88, 89 y 90 | Texto localizado en reproducción de la edición; cotejo directo oficial pendiente |
 | Resolución INAENE 2/2026 | G.O. 71 Ordinaria, 02-09-2026 | GOC-2026-478-O71 | Procedimiento de creación, fusión, escisión y extinción | Texto localizado en reproducción de la edición; cotejo directo oficial pendiente |
 | Resolución BCC 98/2026 | G.O. 71 Ordinaria, 02-09-2026 | GOC-2026-476-O71 | Aportaciones dinerarias para constitución | Ficha y publicación identificadas; cotejo íntegro pendiente |
-| Resolución 66/2024 del Ministerio de Educación | G.O. 78 Ordinaria, 19-08-2024 | Identificador por cotejar | Creación del INAENE | Referencia localizada en el índice de la edición; cotejo íntegro pendiente |
+| Decreto 108/2024 del Consejo de Ministros | G.O. 78 Ordinaria, 19-08-2024 | GOC-2024-447-O78 | Creación del INAENE | Identificado en el sumario; cotejo del texto íntegro pendiente |
 | Decreto-Ley 88/2024, anotado y confrontado | G.O. 12 Edición Especial, 07-09-2026 | GOC-2026-496-ES12 | Texto anotado y confrontado publicado tras DL 133/2026 | Texto localizado en reproducción de la edición; cotejo directo oficial y alcance jurídico pendientes |
 
 ## 2. Hallazgo importante sobre el Decreto-Ley 88/2024
@@ -34,7 +34,7 @@ Core debe conservar los tres hitos y no sobrescribir el texto original. Antes de
 ### Prioridad 1 — Constitución
 - DL 88/2024 en su versión temporalmente aplicable, DL 133/2026 y texto anotado/concordado.
 - Resolución INAENE 2/2026.
-- Resolución 66/2024 del Ministerio de Educación.
+- Decreto 108/2024 del Consejo de Ministros.
 - Resolución BCC 98/2026.
 - Normas que regulen actividades prohibidas, condicionadas o sujetas a autorización, una vez identificadas y cotejadas.
 
