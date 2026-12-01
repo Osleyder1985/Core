@@ -110,4 +110,4 @@ Se identificaron los siguientes identificadores GOC en reproducciones de las edi
 - Resolución INAENE 2/2026: GOC-2026-478-O71.
 - Decreto-Ley 88/2024 anotado y concordado: GOC-2026-496-ES12.
 
-Esta actualización registra metadatos localizados, no certifica por sí misma autenticidad del archivo descargado, vigencia ni aplicabilidad. El estado de cotejo directo con la fuente primaria sigue pendiente. Véase [Cierre del corpus jurídico piloto de Core v1](../../../docs/planificacion/cierre-corpus-piloto-v1.md).
+Esta actualización registra metadatos localizados, no certifica por sí misma autenticidad del archivo descargado, vigencia ni aplicabilidad. El estado de cotejo directo con la fuente primaria sigue pendiente. Véase [Cierre del corpus jurídico piloto de Core v1](../../../../docs/planificacion/cierre-corpus-piloto-v1.md).
