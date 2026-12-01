@@ -145,3 +145,54 @@ Las cuatro normas de la G.O. 71 han alcanzado el estado operativo **ORIGINAL_OFI
 El Lote A avanzó de forma sustancial: el PDF institucional de la G.O. 71 fue consultado directamente y permitió comprobar el texto del DL 133/2026, la Resolución BCC 98/2026 y la Resolución INAENE 2/2026, así como la Resolución MINED 30/2026. Se confirmó que la Disposición Final Sexta del DL 133 ordena publicar el texto concordado y que la Segunda se refiere al control de Fiscalía y Contraloría.
 
 El Lote A **no está cerrado**: falta preservar el PDF binario de G.O. 71 y calcular su hash; obtener los PDF oficiales de G.O. 12 Especial y G.O. 62; cotejar el DL 88 concordado y el Decreto 160/2026; y completar revisión humana. Core no debe etiquetar estas normas como TEXTO_COTEJADO o APROBADA_CORPUS hasta superar esos controles.
+
+
+## 8. Segunda ronda de localización — G.O. 12 Especial y G.O. 62 Ordinaria
+
+**Resultado:** no se obtuvo en esta ronda acceso verificable a los PDF alojados directamente en el dominio institucional para estas dos ediciones. El portal institucional no respondió al acceso directo desde el navegador de consulta y las búsquedas por identificador GOC restringidas al dominio oficial no devolvieron el PDF. No se atribuye inexistencia a esos documentos ni se inventa una URL oficial.
+
+### 8.1 G.O. 12 Edición Especial/2026 — DL 88 anotado y concordado
+
+Se volvió a localizar el contenido completo de la edición en la reproducción de vLex y la ficha de Directorio Cubano:
+- Gaceta Especial No. 12, 7 de septiembre de 2026, 57 páginas.
+- GOC-2026-496-ES12: DL 88/2024 anotado y concordado, página impresa 383.
+- GOC-2026-497-ES12: DL 89/2024 anotado y concordado, página impresa 408.
+- GOC-2026-498-ES12: DL 90/2024 anotado y concordado, página impresa 429.
+- Fuentes: https://cuba.vlex.com/vid/diario-oficial-republica-cuba-1133638687 y https://www.directoriocubano.com/servicios/gaceta-oficial/2026/edicion-especial/12/
+
+La nota introductoria del DL 88 concordado en la reproducción vLex efectivamente dice “Disposición Final Segunda” del DL 133/2026. Esto confirma que la discordancia está en esa reproducción, pero todavía no permite afirmar si está también en la publicación oficial. El texto oficial de DL 133 consultado en la G.O. 71 asigna el mandato de concordancia a la Disposición Final Sexta, no a la Segunda.
+
+**Tratamiento jurídico:** el DL 88 concordado es una versión oficial de consulta/concordancia, pero no debe modelarse como un segundo decreto modificativo. Para reconstruir vigencia, Core debe conservar como instrumentos modificativos autónomos el DL 133/2026 y demás normas que expresamente modifican el DL 88. Las notas explicativas y marcas editoriales se almacenan separadas del texto normativo operativo.
+
+Estado: **LOCALIZADA_SECUNDARIA**. No hay PDF oficial preservado, hash ni integridad comprobada.
+
+### 8.2 G.O. 62 Ordinaria/2026 — Decreto 160/2026
+
+Se localizó la reproducción de la G.O. 62 y el texto íntegro del Decreto 160/2026:
+- Publicación: 28 de julio de 2026, G.O. 62 Ordinaria.
+- Identificador: GOC-2026-412-O62.
+- Página impresa inicial: 1921; edición reproducida de 10 páginas.
+- Fuente de lectura: https://www.directoriocubano.com/servicios/gaceta-oficial/2026/ordinaria/62/
+- Reproducción secundaria adicional: https://www.cibercuba.com/s/gacetaoficial/decreto-160-de-2026-de-consejo-de-ministros
+
+El Decreto 160 distingue entre actividades no autorizadas y actividades autorizables o condicionadas, por actor económico. Contiene un Anexo Único organizado por sectores y actividades con códigos CNAE. Entre los puntos que requieren especial cuidado para el piloto:
+- el código CNAE es una referencia para delimitar la actividad, pero no reemplaza el análisis del alcance material ni las condiciones específicas del texto;
+- algunas actividades son no autorizadas para un tipo de actor, pero autorizables o condicionadas para otro;
+- ciertas actividades autorizables dependen de concesión, aprobación estatal, certificación técnica, autorización ambiental u otra habilitación sectorial;
+- la sección de Educación distingue enseñanza formal con titulación oficial (no autorizada a actores no estatales), cuidado de niños (autorizable o condicionada) y determinadas clases que solo pueden impartir trabajadores por cuenta propia sin contratar trabajadores;
+- las actividades de salud también presentan distinciones: algunas quedan reservadas al Sistema Nacional de Salud, mientras que determinados servicios farmacéuticos, ópticos, de cuidado y rehabilitación aparecen como autorizables;
+- las disposiciones especiales regulan, entre otras materias, arrendamiento a residentes en el exterior y consulta patrimonial en zonas priorizadas;
+- la Disposición Final Segunda encomienda a los organismos rectores emitir disposiciones de implementación, requisitos y mecanismos de supervisión basados en riesgo en un plazo de siete días;
+- la Disposición Final Cuarta dispone entrada en vigor a los siete días posteriores a la publicación; cómputo preliminar: 4 de agosto de 2026, sujeto a validación jurídica del método.
+
+El Decreto 160 deroga el Decreto 107/2024. La lista de actividades debe cargarse como reglas estructuradas con actor, actividad, código CNAE de referencia, categoría normativa, condición, autoridad, habilitación, fuente y fecha de vigencia. No debe reducirse a una tabla binaria “permitida/prohibida”.
+
+Estado: **LOCALIZADA_SECUNDARIA**. No hay PDF oficial preservado, hash ni integridad comprobada.
+
+### 8.3 Consecuencia para la prioridad del corpus
+
+El Decreto 160/2026 se mantiene como P0 para el filtro de actividad y el DL 88 concordado como referencia esencial para reconstrucción y lectura de la versión vigente. Ambos permanecen bloqueados para uso definitivo hasta obtener los PDF oficiales, preservar originales, calcular SHA-256, comprobar continuidad e integridad y completar revisión jurídica humana.
+
+### 8.4 Próxima acción
+
+La búsqueda en esta ronda no ha permitido avanzar a ORIGINAL_OFICIAL_OBTENIDO para G.O. 12 o G.O. 62. Se debe intentar la obtención por un canal institucional alternativo (índice/archivo de Gaceta, enlace difundido por organismo emisor o solicitud institucional), sin convertir enlaces de terceros en “fuente oficial”. Mientras tanto, se puede preparar el esquema de datos y los casos de prueba sobre las copias secundarias, marcándolos expresamente como provisionales.
