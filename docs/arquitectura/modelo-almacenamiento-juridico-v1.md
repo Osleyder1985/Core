@@ -1,6 +1,6 @@
 # Modelo de almacenamiento jurídico de Core
 
-**Estado:** propuesta de modelo de datos v1, pendiente de aprobación funcional.  
+**Estado:** modelo de datos v1 aprobado funcionalmente por el usuario el 30 de noviembre de 2026.  
 **Alcance:** legislación cubana; primera aplicación a Mipymes privadas.  
 **Principio:** conservar la fuente original, estructurar las disposiciones y mantener la historia normativa sin sobrescribir versiones anteriores.
 
